@@ -1,0 +1,1152 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Navidad · Printora</title>
+<link rel="canonical" href="https://printora.mx/navidad.html"><meta name="description" content="Detalles navideños impresos en 3D: árboles, esferas con nombre, nacimientos y más. Elige, personaliza y pide por Instagram."><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Printora"><meta property="og:title" content="Navidad · Printora"><meta property="og:description" content="Detalles navideños impresos en 3D: árboles, esferas con nombre, nacimientos y más. Elige, personaliza y pide por Instagram."><meta property="og:url" content="https://printora.mx/navidad.html"><meta property="og:image" content="https://printora.mx/img/letrero-navidad.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="claude:search" content="Catálogo navideño de Printora, un taller de impresión 3D: árboles, esferas con nombre, nacimientos, calendarios de adviento y detalles para decorar o regalar, con precios en pesos mexicanos. Se abre un producto, se eligen opciones y colores y se agrega al carrito o se genera un mensaje de pedido. Diseño en verde pino y rojo, parecido a una tienda en línea de temporada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Dancing+Script:wght@700&family=Oswald:wght@600&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#fbf6ee; --surface:#ffffff; --ink:#1d2a24; --text:#3d4a43; --muted:#6f7a73; --line:#eadfcf;
+  --pino:#1f4d3a; --pino2:#2e6a50; --rojo:#b3262e; --rojo2:#d64545; --oro:#c9a03b; --oro2:#f1d68a; --crema:#f4ead8;
+  --shadow:0 1px 0 rgba(29,42,36,.04),0 10px 28px -16px rgba(29,42,36,.35);
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;line-height:1.1;text-wrap:balance}
+a{color:inherit}
+button,select,input{font:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--pino);color:#fff;border-bottom:3px solid var(--oro)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.mini{display:flex;align-items:center;gap:8px;font:700 20px var(--display);text-decoration:none;color:#fff}
+.mini i{width:26px;height:26px;border-radius:8px;background:var(--rojo);display:grid;place-items:center;font-style:normal;font-size:14px;box-shadow:inset 0 0 0 3px var(--rojo),inset 0 0 0 6px var(--oro2);color:var(--ink)}
+.nv-back{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:44;display:inline-flex;align-items:center;gap:6px;border:0;cursor:pointer;background:var(--pino);color:#fff;font:800 14px/1 var(--body);padding:12px 16px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(29,42,36,.5);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s}.nv-back.on{opacity:1;transform:none;pointer-events:auto}.nv-back:focus-visible{outline:3px solid var(--oro);outline-offset:2px}@media (prefers-reduced-motion:reduce){.nv-back{transition:none}}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:800;font-size:14px;background:rgba(255,255,255,.14);padding:8px 14px;border-radius:999px;color:#fff}
+.back:hover{background:rgba(255,255,255,.24)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(165deg,var(--pino) 0%,#173d2e 60%,#122f24 100%);color:#fff;padding-block:46px 64px}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.snow{position:absolute;inset:0;pointer-events:none;background-image:
+  radial-gradient(2px 2px at 8% 20%,rgba(255,255,255,.8) 50%,transparent 51%),
+  radial-gradient(3px 3px at 22% 70%,rgba(255,255,255,.6) 50%,transparent 51%),
+  radial-gradient(2px 2px at 35% 35%,rgba(255,255,255,.7) 50%,transparent 51%),
+  radial-gradient(3px 3px at 52% 82%,rgba(255,255,255,.5) 50%,transparent 51%),
+  radial-gradient(2px 2px at 64% 18%,rgba(255,255,255,.8) 50%,transparent 51%),
+  radial-gradient(3px 3px at 78% 55%,rgba(255,255,255,.6) 50%,transparent 51%),
+  radial-gradient(2px 2px at 90% 28%,rgba(255,255,255,.7) 50%,transparent 51%),
+  radial-gradient(2px 2px at 95% 80%,rgba(255,255,255,.6) 50%,transparent 51%),
+  radial-gradient(2px 2px at 14% 92%,rgba(255,255,255,.7) 50%,transparent 51%),
+  radial-gradient(3px 3px at 45% 8%,rgba(255,255,255,.5) 50%,transparent 51%)}
+.eyebrow{font:800 13px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--oro2)}
+.word{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 18px}
+.blk{--s:54px;width:var(--s);height:var(--s);border-radius:calc(var(--s)*.26);padding:calc(var(--s)*.14);background:var(--m);box-shadow:inset 0 -5px 0 rgba(0,0,0,.12),0 6px 14px -8px rgba(0,0,0,.5)}
+.blk>span{display:grid;place-items:center;width:100%;height:100%;border-radius:calc(var(--s)*.17);background:var(--c);font:700 calc(var(--s)*.44) var(--display);color:var(--l,#1d2a24)}
+.hero h1{color:#fff;font-size:clamp(32px,4.6vw,52px)}
+.hero p{font-size:18px;max-width:30em;margin:12px 0 20px;color:rgba(255,255,255,.9)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 20px;font-weight:800;text-decoration:none;font-size:15.5px;cursor:pointer}
+.btn.gold{background:var(--oro);color:var(--ink)}
+.btn.gold:hover{background:var(--oro2)}
+.btn.red{background:var(--rojo);color:#fff}
+.btn.red:hover{background:var(--rojo2)}
+.hero-ph{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);border:4px solid var(--oro)}
+.hero-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-ph .tag{position:absolute;left:12px;bottom:12px;background:var(--rojo);color:#fff;border-radius:12px;padding:7px 12px;font-weight:800;font-size:14px}
+.garland{height:18px;background:repeating-linear-gradient(90deg,var(--rojo) 0 18px,var(--oro) 18px 36px,var(--pino2) 36px 54px);position:relative;z-index:2;margin-top:-9px;border-radius:0}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.hero-ph{aspect-ratio:4/3;max-width:520px}.blk{--s:42px}}
+@media (max-width:420px){.blk{--s:34px}.word{gap:5px}}
+
+.xnav{position:sticky;top:58px;z-index:15;background:rgba(251,246,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.xnav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.xnav .wrap::-webkit-scrollbar{display:none}
+.xnav a{flex:none;text-decoration:none;font-weight:700;font-size:14px;color:var(--pino);padding:7px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);white-space:nowrap}
+.xnav a:hover{border-color:var(--pino);background:#eef4f0}
+@media (min-width:821px){.xnav .wrap{flex-wrap:wrap;justify-content:center;overflow:visible}.xnav a{font-size:12.5px;padding:5px 9px}.xnav .wrap{gap:4px;max-width:1240px}}
+section.sec{scroll-margin-top:120px}
+/* producto */
+section.sec{padding-block:40px}
+.sh h2{font-size:clamp(26px,3.2vw,34px)}
+.sh p{margin:6px 0 18px;color:var(--muted)}
+.prod{background:var(--surface);border-radius:28px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:2px solid var(--line)}
+.gal{background:var(--crema);padding:16px;display:flex;flex-direction:column;gap:10px}
+.main{border-radius:20px;overflow:hidden;aspect-ratio:4/5;background:var(--bg)}
+.main img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs{display:flex;gap:8px}
+.thumbs button{border:0;padding:0;width:68px;height:68px;border-radius:12px;overflow:hidden;opacity:.6;cursor:pointer;box-shadow:inset 0 0 0 2px var(--line);background:none}
+.thumbs button[aria-pressed="true"]{opacity:1;outline:3px solid var(--rojo);outline-offset:1px}
+.thumbs img{width:100%;height:100%;object-fit:contain;display:block;background:#f3ede2}
+.info{padding:24px 26px 26px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.badge{align-self:flex-start;background:var(--rojo);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.info h3{font-size:clamp(26px,3vw,32px)}
+.info>p{margin:0}
+.price{display:flex;align-items:baseline;gap:8px}
+.price b{font:700 34px var(--display);color:var(--rojo);font-variant-numeric:tabular-nums}
+.price small{color:var(--muted);font-weight:700}
+.feat{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:15px}
+.feat li{display:flex;gap:8px;align-items:flex-start}
+.feat li::before{content:"✦";color:var(--oro);font-weight:800}
+.form{display:grid;gap:14px;border-top:2px dashed var(--line);padding-top:16px;margin-top:4px}
+.form h4{margin:0;font:700 19px var(--display);color:var(--ink)}
+.fld{display:grid;gap:6px}
+.fld>span{font-weight:800;font-size:14px;color:var(--ink)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{position:relative;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--bg);border-radius:12px;padding:8px 12px 8px 8px;font-weight:800;font-size:14.5px;color:var(--ink)}
+.opt i{width:26px;height:26px;border-radius:8px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.12),inset 0 -3px 0 rgba(0,0,0,.1)}
+.opt input:checked+span{border-color:var(--rojo);background:#fff3f1}
+.opt input:focus-visible+span{outline:3px solid var(--oro);outline-offset:2px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:42px;height:42px;border-radius:12px;border:2px solid var(--line);background:var(--bg);font-weight:800;font-size:20px;color:var(--ink);cursor:pointer}
+.qty input{width:70px;height:42px;text-align:center;border:2px solid var(--line);border-radius:12px;background:var(--bg);font-weight:800;font-size:17px;color:var(--ink)}
+.sum{background:var(--crema);border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.sum b{font:700 26px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.sum small{color:var(--muted);font-weight:700;font-size:13.5px}
+.sum b{white-space:nowrap}@media (max-width:420px){.sum b{font-size:22px}}
+@media (max-width:760px){.prod{grid-template-columns:1fr}.main{aspect-ratio:1/1}.info{padding:18px 18px 22px}}
+
+/* cómo pedir */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:var(--surface);border-radius:18px;padding:16px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:flex-start;border:2px solid var(--line)}
+.step .n{flex:0 0 34px;height:34px;border-radius:10px;background:var(--pino);color:#fff;display:grid;place-items:center;font:700 17px var(--display)}
+.step b{display:block;color:var(--ink)}
+.step p{margin:2px 0 0;font-size:14.5px}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.note{margin-top:16px;background:#fff3f1;border:2px solid #f1c9c4;border-radius:16px;padding:12px 16px;font-size:15px}
+
+footer{padding-block:24px 40px;text-align:center;color:var(--muted);font-size:13.5px}
+
+/* modal */
+.sheet{position:fixed;inset:0;background:rgba(15,25,20,.55);display:grid;place-items:center;padding:16px;z-index:50}
+.sheet[hidden]{display:none}
+.box{background:var(--surface);border-radius:24px;max-width:460px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.35);position:relative;max-height:calc(100dvh - 32px);overflow:auto}
+.box h3{font-size:22px;margin-bottom:4px;padding-right:40px}
+.box textarea{width:100%;min-height:130px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px;font:600 15px var(--body);margin:10px 0}
+.x{position:absolute;right:12px;top:12px;border:0;background:var(--crema);color:var(--ink);border-radius:10px;width:36px;height:36px;font-weight:800;cursor:pointer}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.go a{color:#fff}
+.ig{background:linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af)}
+.fb{background:#1877f2}.wa{background:#128c4a}
+.ok{background:#e6f4ec;color:#1f5c43;border-radius:12px;padding:10px 12px;font-size:14.5px;margin-top:8px}
+.ok[hidden]{display:none}
+.grp{scroll-margin-top:120px;padding-top:34px}
+.grp h2{font-size:clamp(28px,3.6vw,38px);margin:0 0 10px;color:var(--pino)}
+.grp .sub{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:12px;border-bottom:2px dashed var(--line)}
+.grp .sub a{text-decoration:none;font-weight:700;font-size:13px;color:var(--pino);padding:5px 11px;border-radius:999px;background:#eef4f0;border:1.5px solid transparent}
+.grp .sub a:hover{border-color:var(--pino)}
+@media (min-width:821px){.xnav a{font-size:14px;padding:7px 14px}}
+.fld[hidden]{display:none!important}
+.main.fit img{object-fit:contain;background:#fbf6ee}
+#tejido .main.fit img{background:#1c3d30}
+.gal,.info{min-width:0}.thumbs{overflow-x:auto;scrollbar-width:none;padding:5px 5px 6px;margin:-5px -5px -6px}
+.pv{margin:2px 0 4px}
+.pv-h{font-weight:800;font-size:13px;margin-bottom:6px;color:var(--pino)}
+.pv-stage{border-radius:18px;overflow:hidden;background:radial-gradient(circle at 30% 20%,#2f5a45,#163428);padding:14px;display:flex;justify-content:center}
+.pv-copo{width:min(240px,70%);height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
+.pv-copo .pv-body{stroke:var(--pvc,#c8101a)}.pv-copo .pv-fill{fill:var(--pvc,#c8101a)}
+.pv-name{font-family:"Dancing Script",cursive;font-weight:700;font-size:34px;fill:var(--pvn,#fff);paint-order:stroke;stroke:rgba(0,0,0,.18);stroke-width:1px}
+.pv-sw{padding:0;position:relative;display:block}
+.pv-sw img{display:block;width:100%;height:auto}
+.pv-sname{position:absolute;left:50%;top:58.2%;transform:translate(-50%,-50%);font-family:Oswald,"Arial Narrow",sans-serif;font-weight:600;color:#d6d6d6;white-space:nowrap;line-height:1}
+.pv-note[hidden]{display:none}
+.pv-note{display:block;color:var(--muted,#6f7a73);margin-top:6px;font-size:12px}
+
+/* tarjetas compactas */
+.mxn{margin:22px 0 0;color:var(--muted);font-size:14.5px}
+section.sec{padding-block:10px}
+.grp{padding-top:30px}
+.grp .sub{margin-bottom:6px}
+.grp .sub a{padding:8px 13px}
+.tgl{background:var(--pino);color:#fff;align-self:flex-start;margin-top:2px}
+.tgl:hover{background:var(--pino2)}
+.tgl span{font-size:13px}
+.prod.closed .more{display:none}
+.prod.closed h3,.prod.closed .main{cursor:pointer}
+.more{display:grid;gap:12px}
+.prod:not(.closed) .gal{align-self:start;position:sticky;top:124px}
+@media (min-width:761px){.prod:not(.closed){background:linear-gradient(90deg,var(--crema) 50%,var(--surface) 50%)}}
+.prod.closed{grid-template-columns:300px 1fr}
+.prod.closed .main{aspect-ratio:1/1}
+.lnk{border:0;background:none;padding:0 2px;color:var(--rojo);font:inherit;font-weight:800;text-decoration:underline;cursor:pointer}
+.nhint{color:var(--muted);font-size:13px;font-weight:700}
+.ferr{color:#b3262e;font-weight:800;font-size:14px;background:#fff3f1;border-radius:10px;padding:7px 10px}
+.ferr[hidden]{display:none}
+input.txt.bad,.opts.bad{outline:3px solid rgba(214,69,69,.35);outline-offset:3px;border-radius:12px}
+input.txt.bad{border-color:#d64545!important}
+.phint{flex-basis:100%;font-size:13.5px;margin-top:6px;background:#fff6d9;color:#5b4500;border-radius:10px;padding:8px 10px}
+.phint:empty{display:none}
+.dz .opt span{padding:8px 12px}
+.opt.off{opacity:.45}
+.dzc{color:var(--muted);font-weight:700}
+.gal .main{position:relative}
+footer a{display:inline-block;padding:10px 6px}
+@media (max-width:760px){
+  .prod.closed{grid-template-columns:116px 1fr;border-radius:22px}
+  .prod.closed .gal{padding:12px 0 12px 12px;justify-content:flex-start;background:transparent}
+  .prod.closed .price{flex-wrap:wrap;gap:0 6px}
+  .prod.closed .thumbs{display:none}
+  .prod.closed .main{border-radius:14px}
+  .prod.closed .info{padding:12px 14px 14px 4px;gap:6px}
+  .prod.closed .info h3{font-size:19px}
+  .prod.closed .price b{font-size:23px}
+  .prod.closed .price small{font-size:12px}
+  .prod.closed .badge{font-size:10.5px;padding:3px 8px}
+  .prod.closed .info>p{font-size:14px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .prod.closed .tgl{padding:10px 14px;font-size:14px;width:100%}
+  .prod:not(.closed) .gal{position:static}
+}
+</style>
+</head>
+<body>
+
+<header class="bar"><div class="wrap">
+  <a class="mini" href="index.html"><i>P</i>printora</a>
+  <a class="back" href="index.html">← Catálogo completo</a>
+</div></header>
+
+<section class="hero">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Temporada navideña 2026</div>
+      <div class="word" id="word" aria-hidden="true"></div>
+      <h1>Decora tu Navidad con Printora</h1>
+      <p>Piezas navideñas hechas en 3D con mucho amor en Colima. Perfectas para decorar tu casa o para regalar 🎁</p>
+      <a class="btn gold" href="#piezas">Ver las piezas ↓</a>
+    </div>
+    <div class="hero-ph"><img src="img/arbol2.jpg" alt="Dos árboles de Navidad verdes con estrella dorada"><span class="tag">🎄 Piezas navideñas desde $30 MXN</span></div>
+  </div>
+</section>
+<div class="garland" aria-hidden="true"></div>
+<nav class="xnav" id="piezas" aria-label="Piezas navideñas"><div class="wrap"><a href="#g-arboles">🎄 Árboles</a><a href="#g-nacimientos">⭐ Nacimientos</a><a href="#g-deco">🏡 Decoración</a><a href="#g-arbol">✨ Para tu árbol</a><a href="#g-hornear">🍪 Para hornear</a></div></nav>
+
+<main class="wrap">
+  <p class="mxn">💰 Precios en pesos mexicanos (MXN). Toca <b>“Ver opciones y pedir”</b> para elegir colores, tamaño y cantidad.</p>
+  <div class="grp" id="g-arboles"><div class="wrap"><h2>🎄 Árboles</h2><div class="sub"><a href="#arbol">🎄 Arbolito</a><a href="#arbolluz">🕯️ Árbol de luz</a><a href="#dulcero">🍫 Dulcero</a></div></div></div>
+  <section class="sec" id="arbol">
+    <div class="prod" data-name="Árbol de Navidad" data-price="130" data-unit="árbol" data-units="árboles">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/arbol.jpg" alt="Árboles de Navidad en verde olivo y beige con estrella"></div>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/arbol.jpg" data-alt="Árboles de Navidad en verde olivo y beige con estrella" aria-label="Foto 1"><img loading="lazy" decoding="async" src="img/th/arbol.jpg" alt=""></button>
+          <button type="button" aria-pressed="false" data-src="img/arbol2.jpg" data-alt="Dos árboles de Navidad verdes con estrella dorada" aria-label="Foto 2"><img loading="lazy" decoding="async" src="img/th/arbol2.jpg" alt=""></button>
+          <button type="button" aria-pressed="false" data-src="img/arbol3.jpg" data-alt="Árbol de Navidad beige con estrella beige" aria-label="Foto 3"><img loading="lazy" decoding="async" src="img/th/arbol3.jpg" alt=""></button>
+        </div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Árbol de Navidad</h3>
+        <div class="price"><b>$130</b><small>MXN · cada uno</small></div>
+        <p>Arbolito decorativo con hojas en capas y su estrella arriba. Se ve precioso en un librero, escritorio o en la mesa de Navidad ✨</p>
+        <ul class="feat">
+          <li>Mide 15 cm de altura</li>
+          <li>Árbol en verde olivo, rojo nochebuena o beige</li>
+          <li>Estrella en dorado o beige</li>
+          <li>Base en chocolate o beige</li>
+          <li>Listo de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Color del árbol</span>
+            <div class="opts" role="radiogroup" aria-label="Color del árbol" data-label="Árbol">
+              <label class="opt"><input type="radio" name="arbol" value="Verde olivo (13)" checked><span><i style="background:#566852"></i>Verde olivo</span></label>
+              <label class="opt"><input type="radio" name="arbol" value="Rojo nochebuena (3)"><span><i style="background:#8e0a12"></i>Rojo nochebuena</span></label>
+              <label class="opt"><input type="radio" name="arbol" value="Beige (26)"><span><i style="background:#ecdcb8"></i>Beige</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Color de la estrella</span>
+            <div class="opts" role="radiogroup" aria-label="Color de la estrella" data-label="Estrella">
+              <label class="opt"><input type="radio" name="estrella" value="Dorada (8)" checked><span><i style="background:#c48e1c"></i>Dorada</span></label>
+              <label class="opt"><input type="radio" name="estrella" value="Beige (26)"><span><i style="background:#ecdcb8"></i>Beige</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Color de la base</span>
+            <div class="opts" role="radiogroup" aria-label="Color de la base" data-label="Base">
+              <label class="opt"><input type="radio" name="arbolbase" value="Chocolate (28)" checked><span><i style="background:#5a2e1c"></i>Chocolate</span></label>
+              <label class="opt"><input type="radio" name="arbolbase" value="Beige (26)"><span><i style="background:#ecdcb8"></i>Beige</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 árbol × $130 MXN</small></div><b class="total">$130 MXN</b></div>
+          <button class="btn red" type="submit">🎄 Pedir mi arbolito</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="arbolluz" style="padding-top:6px">
+    <div class="prod" data-name="Arbolito de luz" data-price="150" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/arbolluz.jpg" alt="Arbolito blanco con estrellas caladas iluminado por dentro con una vela LED"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Arbolito de luz</h3>
+        <div class="price"><b>desde $130</b><small>MXN</small></div>
+        <p>Arbolito con estrellitas caladas: le pones una vela LED adentro y llena tu espacio de lucecitas ✨ Precioso para la mesa, el librero o la mesita de noche.</p>
+        <ul class="feat">
+          <li>Mide aprox. 12 cm de alto</li>
+          <li>Con vela LED incluida: $150 MXN</li>
+          <li>Sin vela: $130 MXN</li>
+          <li>Colores: blanco, beige o verde olivo</li>
+          <li>Úsalo solo con vela LED (no con vela de fuego)</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Opción</span>
+            <div class="opts" role="radiogroup" aria-label="Con o sin vela" data-label="Opción">
+              <label class="opt"><input type="radio" name="luzop" value="Con vela LED" data-price="150" checked><span>Con vela LED · $150</span></label>
+              <label class="opt"><input type="radio" name="luzop" value="Sin vela" data-price="130"><span>Sin vela · $130</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color del arbolito" data-label="Color"><label class="opt"><input type="radio" name="luzcol" value="Blanco (31)" checked><span><i style="background:#f6f6f0"></i>Blanco</span></label><label class="opt"><input type="radio" name="luzcol" value="Beige (26)" ><span><i style="background:#ecdcb8"></i>Beige</span></label><label class="opt"><input type="radio" name="luzcol" value="Verde olivo (13)" ><span><i style="background:#566852"></i>Verde olivo</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $150 MXN</small></div><b class="total">$150 MXN</b></div>
+          <button class="btn red" type="submit">🕯️ Pedir mi arbolito de luz</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="dulcero" style="padding-top:6px">
+    <div class="prod" data-name="Árbol dulcero" data-price="220" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/dulcero.jpg" alt="Árboles de Navidad acanalados en beige y verde olivo; uno abierto con chocolates adentro"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Árbol dulcero</h3>
+        <div class="price"><b>desde $95</b><small>MXN</small></div>
+        <p>Un arbolito que se abre en dos: la base es una cajita para guardar dulces, chocolates o un regalito 🎁 Decora tu mesa y sorprende a quien se lo regales.</p>
+        <ul class="feat">
+          <li>Grande de 22 cm: $220 MXN</li>
+          <li>Chico de 11 cm: $95 MXN</li>
+          <li>Promo grande + chico: $290 MXN</li>
+          <li>La tapa (el pino) se quita y la base guarda tus dulces</li>
+          <li>Colores: beige, verde olivo o rojo tinto</li>
+          <li>Se entrega vacío</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="dultam" value="Grande 22 cm" data-price="220" checked><span>Grande 22 cm · $220</span></label>
+              <label class="opt"><input type="radio" name="dultam" value="Chico 11 cm" data-price="95"><span>Chico 11 cm · $95</span></label>
+              <label class="opt"><input type="radio" name="dultam" value="Promo grande + chico" data-price="290"><span>Promo 2 tamaños · $290</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color del dulcero" data-label="Color"><label class="opt"><input type="radio" name="dulcol" value="Beige (26)" checked><span><i style="background:#ecdcb8"></i>Beige</span></label><label class="opt"><input type="radio" name="dulcol" value="Verde olivo (13)" ><span><i style="background:#566852"></i>Verde olivo</span></label><label class="opt"><input type="radio" name="dulcol" value="Rojo nochebuena / tinto (3)" ><span><i style="background:#8e0a12"></i>Rojo tinto</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $220 MXN</small></div><b class="total">$220 MXN</b></div>
+          <button class="btn red" type="submit">🍫 Pedir mi árbol dulcero</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+
+
+  <div class="grp" id="g-nacimientos"><div class="wrap"><h2>⭐ Nacimientos</h2><div class="sub"><a href="#nacimiento">⭐ Nacimiento</a><a href="#combo">🎁 Combo</a><a href="#sagrada">🤍 Sagrada Familia</a></div></div></div>
+  <section class="sec" id="nacimiento" style="padding-top:6px">
+    <div class="prod" data-name="Nacimiento" data-price="400" data-unit="nacimiento" data-units="nacimientos">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/nacimiento.jpg" alt="Nacimiento blanco mate con arco, la Virgen María, San José, el Niño Jesús, dos borreguitos y estrella dorada"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Nacimiento</h3>
+        <div class="price"><b>$400</b><small>MXN · set completo</small></div>
+        <p>Nacimiento de estilo moderno, con su arco y una estrella dorada en lo alto. Un detalle precioso para tu casa o para regalar en Navidad 🤍</p>
+        <ul class="feat">
+          <li>Mide aprox. 20 cm de ancho y 16 cm de alto</li>
+          <li>Blanco mate con estrella dorada</li>
+          <li>Incluye a la Virgen María, San José, el Niño Jesús, 2 borreguitos y el arco con su base</li>
+          <li>Se hace sobre pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 nacimiento × $400 MXN</small></div><b class="total">$400 MXN</b></div>
+          <button class="btn red" type="submit">⭐ Pedir mi nacimiento</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="combo" style="padding-top:6px">
+    <div class="prod" data-name="Combo Nacimiento (Sagrada Familia + Árbol + Charola)" data-price="300" data-unit="combo" data-units="combos">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/combo-nacimiento.jpg" alt="Sagrada Familia beige y árbol de Navidad verde con estrella dorada sobre una charola ovalada acanalada"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Combo navideño</span>
+        <h3>Combo Nacimiento</h3>
+        <div class="price"><b>$300</b><small>MXN · por separado $360</small></div>
+        <p>Todo listo para decorar tu mesa o tu entrada esta Navidad 🎄🤍 Incluye la Sagrada Familia, el Árbol de Navidad y una charola acanalada para acomodarlos juntos.</p>
+        <ul class="feat">
+          <li>Sagrada Familia de 11.5 cm en beige</li>
+          <li>Árbol de Navidad de 15 cm en verde olivo, con estrella dorada y base chocolate</li>
+          <li>Charola ovalada acanalada en beige</li>
+          <li>Te ahorras $60 contra comprarlos por separado</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 combo × $300 MXN</small></div><b class="total">$300 MXN</b></div>
+          <button class="btn red" type="submit">🎁 Pedir mi combo</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="sagrada" style="padding-top:6px">
+    <div class="prod" data-name="Sagrada Familia" data-price="180" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/sagrada.jpg" alt="Figura de la Sagrada Familia en color beige: San José con su bastón y la Virgen María cargando al Niño Jesús"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Sagrada Familia</h3>
+        <div class="price"><b>desde $140</b><small>MXN</small></div>
+        <p>San José con su bastón y la Virgen María abrazando al Niño Jesús, en una sola pieza de estilo moderno. Un detalle lleno de significado para tu casa o para regalar 🤍</p>
+        <ul class="feat">
+          <li>Grande de 11.5 cm de alto: $180 MXN</li>
+          <li>Chica de 9 cm de alto: $140 MXN</li>
+          <li>Una sola pieza, en color beige</li>
+          <li>Se hace sobre pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="sftam" value="Grande 11.5 cm" data-price="180" checked><span>Grande 11.5 cm · $180</span></label>
+              <label class="opt"><input type="radio" name="sftam" value="Chica 9 cm" data-price="140"><span>Chica 9 cm · $140</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $180 MXN</small></div><b class="total">$180 MXN</b></div>
+          <button class="btn red" type="submit">🤍 Pedir mi Sagrada Familia</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <div class="grp" id="g-deco"><div class="wrap"><h2>🏡 Decoración</h2><div class="sub"><a href="#jengibre">🍪 Casita de jengibre</a><a href="#tejido">🧶 Colección tejida</a><a href="#posarbol">☕ Posavasos</a><a href="#renos">🦌 Renitos</a><a href="#calendario">📅 Calendario</a><a href="#letrero">🎅 Letrero</a><a href="#servilletero">🌲 Servilletero</a></div></div></div>
+  <section class="sec" id="jengibre" style="padding-top:6px">
+    <div class="prod" data-name="Kit casita de jengibre" data-price="100" data-unit="kit" data-units="kits">
+      <div class="gal">
+        <div class="main fit" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/casita-jengibre.jpg" alt="Dos casitas de jengibre armadas con arbolitos, muñequitos de jengibre y dulces de menta, decoradas en café, blanco, rojo y verde"></div>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/casita-jengibre.jpg" data-alt="Dos casitas de jengibre armadas con arbolitos, muñequitos de jengibre y dulces de menta, decoradas en café, blanco, rojo y verde" aria-label="Foto 1: casita armada"><img loading="lazy" decoding="async" src="img/th/casita-jengibre.jpg" alt=""></button>
+          <button type="button" aria-pressed="false" data-src="img/casita-jengibre-kit.jpg" data-alt="Kit de la casita de jengibre en su marco: casita, arbolitos, muñequitos, dulces de menta y base, listos para despegar y armar" aria-label="Foto 2: kit en su marco"><img loading="lazy" decoding="async" src="img/th/casita-jengibre-kit.jpg" alt=""></button>
+        </div>
+      </div>
+      <div class="info">
+        <span class="badge">Kit para armar</span>
+        <h3>Casita de jengibre</h3>
+        <div class="price"><b>desde $100</b><small>MXN</small></div>
+        <p>Una casita de jengibre con todo y arbolitos, muñequito y dulces de menta 🍪🎄 Llega en su marco como kit: solo despegas las piezas y la armas. ¡Súper divertido para hacer con los niños o para regalar! 🎁</p>
+        <ul class="feat">
+          <li>Mini (marco de 10.6 cm): $100 MXN · ya armada aprox. 8.8 × 4 cm</li>
+          <li>Pequeña (marco de 13.2 cm): $130 MXN · ya armada aprox. 11 × 5 cm</li>
+          <li>Mediana (marco de 15.6 cm): $170 MXN · ya armada aprox. 13 × 6 cm</li>
+          <li><small>Medidas armada: ancho (con arbolitos a los lados) × alto</small></li>
+          <li>4 colores: café, blanco, rojo y verde</li>
+          <li>¿La quieres ya armada? Pregúntanos por mensaje 💬</li>
+          <li>Lista de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="jentam" value="Mini (10.6 cm)" data-price="100" checked><span>Mini 10.6 cm · $100</span></label>
+              <label class="opt"><input type="radio" name="jentam" value="Pequeña (13.2 cm)" data-price="130"><span>Pequeña 13.2 cm · $130</span></label>
+              <label class="opt"><input type="radio" name="jentam" value="Mediana (15.6 cm)" data-price="170"><span>Mediana 15.6 cm · $170</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 kit × $100 MXN</small></div><b class="total">$100 MXN</b></div>
+          <button class="btn red" type="submit">🍪 Pedir mi casita</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="tejido" style="padding-top:6px">
+    <div class="prod" data-name="Colección tejida" data-price="390" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main fit" style="aspect-ratio:4/3;background:#1c3d30"><img loading="lazy" decoding="async" class="mainImg" src="img/tej-set.jpg" alt="Set de 5 figuras con textura tejida sobre una charola: reno, Santa, arbolito con estrella, muñeco de nieve y muñeco de jengibre"></div>
+        <div class="thumbs"><button type="button" aria-pressed="true" data-src="img/tej-set.jpg" data-alt="Set tejido" aria-label="Foto: Set"><img loading="lazy" decoding="async" src="img/th/tej-set.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/tej-reno.jpg" data-alt="Reno tejido" aria-label="Foto: Reno"><img loading="lazy" decoding="async" src="img/th/tej-reno.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/tej-santa.jpg" data-alt="Santa tejido" aria-label="Foto: Santa"><img loading="lazy" decoding="async" src="img/th/tej-santa.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/tej-arbolito.jpg" data-alt="Arbolito tejido" aria-label="Foto: Arbolito"><img loading="lazy" decoding="async" src="img/th/tej-arbolito.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/tej-muneco.jpg" data-alt="Muñeco de nieve tejido" aria-label="Foto: Muñeco de nieve"><img loading="lazy" decoding="async" src="img/th/tej-muneco.jpg" alt=""></button><button type="button" aria-pressed="false" data-src="img/tej-jengibre.jpg" data-alt="Jengibre tejido" aria-label="Foto: Jengibre"><img loading="lazy" decoding="async" src="img/th/tej-jengibre.jpg" alt=""></button></div>
+      </div>
+      <div class="info">
+        <span class="badge">Nuevo</span>
+        <h3>Colección tejida navideña</h3>
+        <div class="price"><b>desde $70</b><small>MXN · set completo $390</small></div>
+        <p>Figuritas con textura de tejido, como si fueran de estambre 🧶 Reno, Santa, arbolito, muñeco de nieve y muñeco de jengibre, armados a mano con sus piezas de colores. ¡Juntos en su charola se ven preciosos! 🎄</p>
+        <ul class="feat">
+          <li>Reno $85 · Santa $70 · Arbolito $70 · Muñeco de nieve $70 · Jengibre $70</li>
+          <li>Set de los 5 + charola: $390 (por separado $435)</li>
+          <li>Set de los 5 sin charola: $330 (por separado $365)</li>
+          <li>Miden aprox. de 7.5 a 9 cm de alto</li>
+          <li>Listos de 5 a 7 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>¿Qué quieres?</span>
+            <div class="opts" role="radiogroup" aria-label="Figura o set" data-label="Elección"><label class="opt"><input type="radio" name="tejtipo" value="Set completo con charola (5 + charola)" data-price="390" data-img="img/tej-set.jpg" checked><span>Set completo + charola · $390</span></label><label class="opt"><input type="radio" name="tejtipo" value="Set de 5 sin charola" data-price="330" data-img="img/tej-set.jpg"><span>Set de 5 sin charola · $330</span></label><label class="opt"><input type="radio" name="tejtipo" value="Reno" data-price="85" data-img="img/tej-reno.jpg"><span>🦌 Reno · $85</span></label><label class="opt"><input type="radio" name="tejtipo" value="Santa" data-price="70" data-img="img/tej-santa.jpg"><span>🎅 Santa · $70</span></label><label class="opt"><input type="radio" name="tejtipo" value="Arbolito con estrella" data-price="70" data-img="img/tej-arbolito.jpg"><span>🎄 Arbolito · $70</span></label><label class="opt"><input type="radio" name="tejtipo" value="Muñeco de nieve" data-price="70" data-img="img/tej-muneco.jpg"><span>⛄ Muñeco de nieve · $70</span></label><label class="opt"><input type="radio" name="tejtipo" value="Muñeco de jengibre" data-price="70" data-img="img/tej-jengibre.jpg"><span>🍪 Jengibre · $70</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $390 MXN</small></div><b class="total">$390 MXN</b></div>
+          <button class="btn red" type="submit">🧶 Pedir mi tejido</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="posarbol" style="padding-top:6px">
+    <div class="prod" data-name="Árbol posavasos" data-price="220" data-unit="set" data-units="sets">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/posarbol.jpg" alt="Tres árboles de Navidad hechos con posavasos apilados en tonos azules, verdes y cafés, con su estrella"></div>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/posarbol.jpg" data-alt="Tres árboles de Navidad hechos con posavasos apilados en tonos azules, verdes y cafés" aria-label="Foto 1"><img loading="lazy" decoding="async" src="img/th/posarbol.jpg" alt=""></button>
+          <button type="button" aria-pressed="false" data-src="img/posarbol2.jpg" data-alt="Árbol posavasos verde junto a una taza sobre uno de los posavasos" aria-label="Foto 2"><img loading="lazy" decoding="async" src="img/th/posarbol2.jpg" alt=""></button>
+        </div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Árbol posavasos</h3>
+        <div class="price"><b>$220</b><small>MXN · set completo</small></div>
+        <p>Un arbolito que se desarma en 4 posavasos con forma de flor 🌲☕ Cuando no los usas, los apilas en su base con tronco y le pones su estrella. ¡Decora y sirve!</p>
+        <ul class="feat">
+          <li>Incluye 4 posavasos, la base con tronco y la estrella</li>
+          <li>Cada posavasos va en un tono distinto, para que el árbol se vea degradado</li>
+          <li><b>Bosque:</b> verdes</li><li><b>Invierno:</b> blanco y azules</li><li><b>Chocolate:</b> blanco, beige y cafés</li><li><b>Nochebuena:</b> blanco, rosa pastel y rojos</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Combinación de colores</span>
+            <div class="opts" role="radiogroup" aria-label="Combinación de colores" data-label="Colores"><label class="opt"><input type="radio" name="posarb" value="Bosque — Verdes (12, 10, 13, 9) · estrella dorada" checked><span><b style="display:inline-flex;gap:2px"><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#12b85e;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#aadbc2;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#566852;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#d8e8b2;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i></b>Bosque</span></label><label class="opt"><input type="radio" name="posarb" value="Invierno — Blanco y azules (31, 19, 21, 22) · estrella gris" ><span><b style="display:inline-flex;gap:2px"><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#f6f6f0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#a6dde8;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#1662d8;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#2e405f;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i></b>Invierno</span></label><label class="opt"><input type="radio" name="posarb" value="Chocolate — Blanco, beige y cafés (31, 26, 27, 28) · estrella dorada" ><span><b style="display:inline-flex;gap:2px"><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#f6f6f0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#ecdcb8;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#a8582c;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#5a2e1c;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i></b>Chocolate</span></label><label class="opt"><input type="radio" name="posarb" value="Nochebuena — Blanco, rosa pastel y rojos (31, 14, 5, 3) · estrella dorada" ><span><b style="display:inline-flex;gap:2px"><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#f6f6f0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#f2c0d2;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#dc1424;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i><i style="width:12px;height:22px;border-radius:4px;display:inline-block;background:#8e0a12;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)"></i></b>Nochebuena</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 set × $220 MXN</small></div><b class="total">$220 MXN</b></div>
+          <button class="btn red" type="submit">☕ Pedir mi árbol posavasos</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="renos" style="padding-top:6px">
+    <div class="prod" data-name="Renito navideño" data-price="75" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/renos.jpg" alt="Tres renitos con textura acanalada en rojo, beige y gris"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Renitos navideños</h3>
+        <div class="price"><b>desde $75</b><small>MXN</small></div>
+        <p>Renitos de estilo moderno con textura acanalada y sus cuernitos. Se ven preciosos solitos, en pareja o junto al arbolito 🎄</p>
+        <ul class="feat">
+          <li>Chico de 13 cm: $75 MXN</li>
+          <li>Grande de 17 cm: $120 MXN</li>
+          <li>Pareja (chico + grande): $180 MXN</li>
+          <li>Colores: rojo nochebuena, beige, gris, café caramelo o chocolate</li>
+          <li>Listo de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="renotam" value="Chico 13 cm" data-price="75" checked><span>Chico 13 cm · $75</span></label>
+              <label class="opt"><input type="radio" name="renotam" value="Grande 17 cm" data-price="120"><span>Grande 17 cm · $120</span></label>
+              <label class="opt"><input type="radio" name="renotam" value="Pareja (13 + 17 cm)" data-price="180"><span>Pareja 13 + 17 cm · $180</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color del renito" data-label="Color"><label class="opt"><input type="radio" name="reno" value="Rojo nochebuena (3)" checked><span><i style="background:#8e0a12"></i>Rojo nochebuena</span></label><label class="opt"><input type="radio" name="reno" value="Beige (26)" ><span><i style="background:#ecdcb8"></i>Beige</span></label><label class="opt"><input type="radio" name="reno" value="Gris (30)" ><span><i style="background:#8d9399"></i>Gris</span></label><label class="opt"><input type="radio" name="reno" value="Café caramelo (27)" ><span><i style="background:#a8582c"></i>Café caramelo</span></label><label class="opt"><input type="radio" name="reno" value="Chocolate (28)" ><span><i style="background:#5a2e1c"></i>Chocolate</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $75 MXN</small></div><b class="total">$75 MXN</b></div>
+          <button class="btn red" type="submit">🦌 Pedir mis renitos</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="calendario" style="padding-top:6px">
+    <div class="prod" data-name="Calendario de Adviento" data-price="120" data-unit="calendario" data-units="calendarios">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/calendario.jpg" alt="Calendario de Adviento en escalera blanca con números del 1 al 24, una estrella dorada y un pino verde al final"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Calendario de Adviento</h3>
+        <div class="price"><b>$120</b><small>MXN · cada uno</small></div>
+        <p>Cuenta los días que faltan para Navidad 🎄 Cada día mueves la estrellita un escalón hasta llegar al pino el 24 de diciembre. ¡A los niños les encanta! ⭐</p>
+        <ul class="feat">
+          <li>Mide aprox. 31 cm de largo y 2 cm de alto (más el pino al final)</li>
+          <li>Escalera blanca con números del 1 al 24, estrella dorada y pino verde olivo</li>
+          <li>Incluye la base, la estrella y el pino</li>
+          <li>Pídelo con tiempo para tenerlo antes del 1 de diciembre</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 calendario × $120 MXN</small></div><b class="total">$120 MXN</b></div>
+          <button class="btn red" type="submit">📅 Pedir mi calendario</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="letrero" style="padding-top:6px">
+    <div class="prod" data-name="Letrero Feliz Navidad" data-price="100" data-unit="letrero" data-units="letreros">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/letrero-navidad.jpg" alt="Letrero rojo Feliz Navidad con gorrito de Santa y pino con estrella blanca, junto a un renito color beige"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Nuevo</span>
+        <h3>Letrero Feliz Navidad</h3>
+        <div class="price"><b>$100</b><small>MXN · cada uno</small></div>
+        <p>El detalle perfecto para tu mesa, repisa o recibidor 🎄 Letrero rojo con gorrito de Santa y pinito con estrella en blanco. Se para solito, ¡no necesita base! ❤️</p>
+        <ul class="feat">
+          <li>Mide aprox. 15 cm de ancho</li>
+          <li>Rojo con detalles en blanco (gorrito y estrella)</li>
+          <li>Grueso y estable para ponerlo de pie</li>
+          <li>El renito de la foto se vende por separado</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 letrero × $100 MXN</small></div><b class="total">$100 MXN</b></div>
+          <button class="btn red" type="submit">🎅 Pedir mi letrero</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="servilletero" style="padding-top:6px">
+    <div class="prod" data-name="Servilletero navideño" data-price="120" data-unit="servilletero" data-units="servilleteros">
+      <div class="gal">
+        <div class="main"><img loading="lazy" decoding="async" class="mainImg" src="img/servilletero.jpg" alt="Servilletero en forma de dos pinos con una estrella calada, color blanco"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Servilletero navideño</h3>
+        <div class="price"><b>$120</b><small>MXN · cada uno</small></div>
+        <p>Dos pinitos con una estrella calada que sostienen tus servilletas. El toque perfecto para tu mesa de Navidad 🌟</p>
+        <ul class="feat">
+          <li>Mide aprox. 12 cm de alto</li>
+          <li>Colores: blanco, beige o verde olivo</li>
+          <li>Listo de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color del servilletero" data-label="Color">
+              <label class="opt"><input type="radio" name="servi" value="Blanco (31)" checked><span><i style="background:#f6f6f0"></i>Blanco</span></label>
+              <label class="opt"><input type="radio" name="servi" value="Beige (26)"><span><i style="background:#ecdcb8"></i>Beige</span></label>
+              <label class="opt"><input type="radio" name="servi" value="Verde olivo (13)"><span><i style="background:#566852"></i>Verde olivo</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 servilletero × $120 MXN</small></div><b class="total">$120 MXN</b></div>
+          <button class="btn red" type="submit">🌲 Pedir mi servilletero</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+  <div class="grp" id="g-arbol"><div class="wrap"><h2>✨ Para tu árbol</h2><div class="sub"><a href="#esferas">✨ Esferas</a><a href="#esfnombre">❄️ Esfera con nombre (y mini llavero)</a><a href="#sueter">🧣 Esfera suéter</a><a href="#arbolnombre">🌲 Arbolito con nombre</a><a href="#huellita">🐾 Huellita</a><a href="#baston">🍬 Bastón</a></div></div></div>
+  <section class="sec" id="esferas" style="padding-top:6px">
+    <div class="prod" data-name="Esferas colgantes" data-price="120" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/esferas.jpg" alt="Seis adornos navideños calados colgados en un pino: arbolito, estrella, campana, ángel, esfera y regalo"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Esferas colgantes</h3>
+        <div class="price"><b>$30</b><small>MXN · cada una · set de 6 en $150</small></div>
+        <p>Adornos calados para colgar en tu árbol o en la puerta. Son 6 figuras: arbolito, estrella, campana, ángel, esfera y regalo 🎁</p>
+        <ul class="feat">
+          <li>Cada una a $30 MXN</li>
+          <li>Set de 6 (una de cada figura) a $150 MXN · te ahorras $30</li>
+          <li>Colores: blanco, beige, rojo o verde olivo</li>
+          <li>Listas para colgar</li>
+          <li>Listas de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>¿Qué quieres?</span>
+            <div class="opts" role="radiogroup" aria-label="Figura o set" data-label="Figura"><label class="opt"><input type="radio" name="esftipo" value="Set de 6 (una de cada figura)" data-price="150" checked><span>Set de 6 · $150</span></label><label class="opt"><input type="radio" name="esftipo" value="Arbolito" data-price="30"><span>Arbolito · $30</span></label><label class="opt"><input type="radio" name="esftipo" value="Estrella" data-price="30"><span>Estrella · $30</span></label><label class="opt"><input type="radio" name="esftipo" value="Campana" data-price="30"><span>Campana · $30</span></label><label class="opt"><input type="radio" name="esftipo" value="Ángel" data-price="30"><span>Ángel · $30</span></label><label class="opt"><input type="radio" name="esftipo" value="Esfera" data-price="30"><span>Esfera · $30</span></label><label class="opt"><input type="radio" name="esftipo" value="Regalo" data-price="30"><span>Regalo · $30</span></label></div>
+          </div>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color de las esferas" data-label="Color"><label class="opt"><input type="radio" name="esfcol" value="Blanco (31)" checked><span><i style="background:#f6f6f0"></i>Blanco</span></label><label class="opt"><input type="radio" name="esfcol" value="Beige (26)" ><span><i style="background:#ecdcb8"></i>Beige</span></label><label class="opt"><input type="radio" name="esfcol" value="Rojo (4)" ><span><i style="background:#c8101a"></i>Rojo</span></label><label class="opt"><input type="radio" name="esfcol" value="Verde olivo (13)" ><span><i style="background:#566852"></i>Verde olivo</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $150 MXN</small></div><b class="total">$150 MXN</b></div>
+          <button class="btn red" type="submit">✨ Pedir mis esferas</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="esfnombre" style="padding-top:6px">
+    <div class="prod" data-name="Esfera con nombre (copo de nieve)" data-price="50" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/esfera-nombre.jpg" alt="Esfera navideña roja calada con un copo de nieve y el nombre Laura en letra cursiva blanca, colgada en un pino"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Personalizada</span>
+        <h3>Esfera con nombre</h3>
+        <div class="price"><b>desde $30</b><small>MXN</small></div>
+        <p>Esfera calada con copo de nieve y el nombre que tú quieras en letra cursiva ❄️ Elige el tamaño grande para tu árbol o el mini como llavero 🔑 Ideal para cada integrante de la familia o para regalar 🎁</p>
+        <ul class="feat">
+          <li>Grande (aprox. 8.7 × 9.4 cm): $50 MXN</li>
+          <li>Mini llavero (aprox. 4.4 × 4.7 cm): $30 MXN · promo 3 por $80</li>
+          <li>Personalizada con el nombre que elijas</li>
+          <li>Esfera de un color y nombre en otro</li>
+          <li>Lista de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="enomtam" value="Grande 8.7 cm (para el árbol)" data-price="50" checked><span>Grande 8.7 cm · $50</span></label>
+              <label class="opt"><input type="radio" name="enomtam" value="Mini 4.4 cm (llavero)" data-price="30" data-mini="1"><span>Mini llavero 4.4 cm · $30</span></label>
+            </div>
+          </div>
+          <div class="fld promo-mini" hidden><span>Promo mini 🔑</span>
+            <div class="opts" role="radiogroup" aria-label="Promo mini" data-label="Presentación">
+              <label class="opt"><input type="radio" name="enompromo" value="Promo 3 llaveros mini" data-price="80" checked><span>Promo 3 llaveros · $80</span></label>
+              <label class="opt"><input type="radio" name="enompromo" value="1 llavero mini" data-price="30"><span>1 llavero · $30</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Nombre(s)</span>
+            <input class="txt" type="text" data-label="Nombre(s)" maxlength="160" placeholder="Ej. Laura, Diego, Sofi" aria-label="Nombre o nombres" style="width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);font:inherit;box-sizing:border-box">
+          </div>
+          <div class="pv" data-pv="copo"><div class="pv-h">👀 Vista previa</div><div class="pv-stage"><svg class="pv-copo" viewBox="0 0 200 215" role="img" aria-label="Vista previa de la esfera con nombre">
+  <defs><clipPath id="cpIn"><circle cx="100" cy="112" r="88"/></clipPath></defs>
+  <g class="pv-body" fill="none" stroke-linecap="square">
+    <circle cx="100" cy="14" r="9" stroke-width="6"/>
+    <rect x="94" y="20" width="12" height="10" stroke="none" class="pv-fill"/>
+    <circle cx="100" cy="112" r="91" stroke-width="12"/>
+    <g clip-path="url(#cpIn)" stroke-width="8"><g transform="rotate(0 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><g transform="rotate(60 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><g transform="rotate(120 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><g transform="rotate(180 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><g transform="rotate(240 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><g transform="rotate(300 100 112)"><line x1="100" y1="112" x2="100" y2="22"/><line x1="100" y1="78" x2="88.5" y2="66.5"/><line x1="100" y1="78" x2="111.5" y2="66.5"/><line x1="100" y1="56" x2="85.6" y2="41.6"/><line x1="100" y1="56" x2="114.4" y2="41.6"/><line x1="100" y1="36" x2="90.6" y2="26.6"/><line x1="100" y1="36" x2="109.4" y2="26.6"/></g><rect x="0" y="92" width="200" height="40" stroke="none" class="pv-fill"/></g>
+  </g>
+  <text class="pv-name" x="100" y="113" text-anchor="middle" dominant-baseline="middle">Tu nombre</text>
+</svg></div><small class="pv-note" hidden>Vista previa con el primer nombre</small></div>
+          <div class="fld"><span>Color</span>
+            <div class="opts" role="radiogroup" aria-label="Color" data-label="Color"><label class="opt"><input type="radio" name="enomcol" value="Rojo con nombre blanco" checked><span><i style="background:#c8101a"></i>Rojo · nombre blanco</span></label><label class="opt"><input type="radio" name="enomcol" value="Verde olivo con nombre blanco"><span><i style="background:#566852"></i>Verde olivo · nombre blanco</span></label><label class="opt"><input type="radio" name="enomcol" value="Blanco con nombre rojo"><span><i style="background:#f6f6f0"></i>Blanco · nombre rojo</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $50 MXN</small></div><b class="total">$50 MXN</b></div>
+          <button class="btn red" type="submit">❄️ Pedir mi esfera</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="sueter" style="padding-top:6px">
+    <div class="prod" data-name="Esfera suéter navideño con nombre" data-price="70" data-unit="esfera" data-units="esferas">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/esfera-sueter.jpg" alt="Esfera en forma de suéter navideño rojo con renos, copos y corazones en blanco y el nombre Eneida al centro"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Personalizada</span>
+        <h3>Esfera suéter navideño</h3>
+        <div class="price"><b>desde $70</b><small>MXN · cada una</small></div>
+        <p>El clásico suéter feo de Navidad 🦌❄️ con renitos, copos y corazones, y el nombre que tú quieras al centro. Perfecta para el árbol de cada integrante de la familia o para regalar 🎁</p>
+        <ul class="feat">
+          <li>Personalizada con el nombre que elijas</li>
+          <li>Chica (para el árbol): $70 MXN</li>
+          <li>Mediana de 15 cm: $100 MXN</li>
+          <li>Grande de 20 × 17 cm (para puerta o pared): $150 MXN</li>
+          <li>Rojo con detalles en blanco</li>
+          <li>Lista para colgar</li>
+          <li>Lista de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Tamaño</span>
+            <div class="opts" role="radiogroup" aria-label="Tamaño" data-label="Tamaño">
+              <label class="opt"><input type="radio" name="swtam" value="Chica" data-price="70" checked><span>Chica · $70</span></label>
+              <label class="opt"><input type="radio" name="swtam" value="Mediana 15 cm" data-price="100"><span>Mediana 15 cm · $100</span></label>
+              <label class="opt"><input type="radio" name="swtam" value="Grande 20 × 17 cm" data-price="150"><span>Grande 20 × 17 cm · $150</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Nombre(s)</span>
+            <input class="txt" type="text" data-label="Nombre(s)" maxlength="160" placeholder="Ej. Eneida, Diego, Sofi" aria-label="Nombre o nombres" style="width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);font:inherit;box-sizing:border-box">
+          </div>
+          <div class="pv" data-pv="sueter"><div class="pv-h">👀 Vista previa</div><div class="pv-stage pv-sw"><img loading="lazy" decoding="async" src="img/esfera-sueter-base.jpg" alt="Vista previa de la esfera suéter con tu nombre"><span class="pv-sname">Tu nombre</span></div><small class="pv-note" hidden>Vista previa con el primer nombre</small></div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 esfera × $70 MXN</small></div><b class="total">$70 MXN</b></div>
+          <button class="btn red" type="submit">🧣 Pedir mi esfera</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="arbolnombre" style="padding-top:6px">
+    <div class="prod" data-name="Arbolito con nombre (3 capas)" data-price="75" data-unit="arbolito" data-units="arbolitos">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/arbol-nombre.jpg" alt="Tres arbolitos verdes de capas con base blanca o beige, estrella de color y nombres en letra cursiva: Joana, Francisco y Lara"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Personalizado</span>
+        <h3>Arbolito con nombre</h3>
+        <div class="price"><b>$75</b><small>MXN · cada uno</small></div>
+        <p>Un arbolito de 3 capas con su estrellita y el nombre que tú quieras en letra cursiva 🌲✨ Para colgar en el árbol, la puerta o para regalarle a cada integrante de la familia 🎁</p>
+        <ul class="feat">
+          <li>Árbol verde con base de color y nombre en relieve</li>
+          <li>La estrella va del mismo color que el nombre</li>
+          <li>Incluye hilo de yute para colgar</li>
+          <li>Listo de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Nombre(s)</span>
+            <input class="txt" type="text" data-label="Nombre(s)" maxlength="160" placeholder="Ej. Joana, Francisco, Lara" aria-label="Nombre o nombres" style="width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);font:inherit;box-sizing:border-box">
+          </div>
+          <div class="fld"><span>Color de la base</span>
+            <div class="opts" role="radiogroup" aria-label="Color de la base" data-label="Base"><label class="opt"><input type="radio" name="anbase" value="Blanco (31)" checked><span><i style="background:#f6f6f0"></i>Blanco</span></label><label class="opt"><input type="radio" name="anbase" value="Beige (26)"><span><i style="background:#ecdcb8"></i>Beige</span></label></div>
+          </div>
+          <div class="fld"><span>Color del nombre y estrella</span>
+            <div class="opts" role="radiogroup" aria-label="Color del nombre y la estrella" data-label="Nombre y estrella"><label class="opt"><input type="radio" name="annom" value="Rosa (17)" checked><span><i style="background:#ff6f86"></i>Rosa</span></label><label class="opt"><input type="radio" name="annom" value="Azul cielo (20)"><span><i style="background:#3fa6e2"></i>Azul</span></label><label class="opt"><input type="radio" name="annom" value="Naranja (2)"><span><i style="background:#f06a14"></i>Naranja</span></label><label class="opt"><input type="radio" name="annom" value="Rojo (4)"><span><i style="background:#c8101a"></i>Rojo</span></label><label class="opt"><input type="radio" name="annom" value="Lila (23)"><span><i style="background:#a990de"></i>Lila</span></label></div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 arbolito × $75 MXN</small></div><b class="total">$75 MXN</b></div>
+          <button class="btn red" type="submit">🌲 Pedir mi arbolito</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  <section class="sec" id="huellita" style="padding-top:6px">
+    <div class="prod" data-name="Huellita navideña con nombre de mascota" data-price="55" data-unit="huellita" data-units="huellitas">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/huellita.jpg" alt="Tres esferas en forma de huellita roja con gorro de Santa, deditos verdes y los nombres Luna, Buddy y Charlie, colgadas en un pino"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Para tu mascota</span>
+        <h3>Huellita navideña con nombre</h3>
+        <div class="price"><b>$55</b><small>MXN · cada una</small></div>
+        <p>¡Que tu perrito o gatito también tenga su esfera en el árbol! 🐶🐱 Huellita con gorrito de Santa y el nombre de tu mascota 🎄 Un regalo precioso para cualquier amante de los animales.</p>
+        <ul class="feat">
+          <li>Con el nombre de tu mascota</li>
+          <li>Rojo, blanco y verde</li>
+          <li>Incluye hilo para colgar</li>
+          <li>Lista de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>Nombre(s) de tu mascota</span>
+            <input class="txt" type="text" data-label="Nombre(s)" maxlength="160" placeholder="Ej. Luna, Firulais, Michi" aria-label="Nombre o nombres de tu mascota" style="width:100%;padding:12px 14px;border-radius:14px;border:2px solid var(--line);font:inherit;box-sizing:border-box">
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 huellita × $55 MXN</small></div><b class="total">$55 MXN</b></div>
+          <button class="btn red" type="submit">🐾 Pedir mi huellita</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+
+
+  
+
+  <section class="sec" id="baston" style="padding-top:6px">
+    <div class="prod" data-name="Bastón de caramelo" data-price="40" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/baston.jpg" alt="Bastones de caramelo rojo con blanco impresos en 3D sobre una mesa de madera, uno con cadenita de bolitas"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Edición navideña</span>
+        <h3>Bastón de caramelo</h3>
+        <div class="price"><b>$40</b><small>MXN · cada uno · set de 4 en $120</small></div>
+        <p>El clásico bastoncito navideño rojo con blanco 🍬 Úsalo como llavero, cuélgalo en tu árbol o dalo de regalito esta Navidad 🎄</p>
+        <ul class="feat">
+          <li>Cada uno a $40 MXN</li>
+          <li>Set de 4 a $120 MXN</li>
+          <li>Incluye cadenita de bolitas</li>
+          <li>Listos de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>¿Qué quieres?</span>
+            <div class="opts" role="radiogroup" aria-label="Pieza o set" data-label="Presentación">
+              <label class="opt"><input type="radio" name="bastipo" value="Set de 4" data-price="120" checked><span>Set de 4 · $120</span></label>
+              <label class="opt"><input type="radio" name="bastipo" value="1 bastón" data-price="40"><span>1 bastón · $40</span></label>
+            </div>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $120 MXN</small></div><b class="total">$120 MXN</b></div>
+          <button class="btn red" type="submit">🍬 Pedir mis bastones</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  
+
+
+
+  <div class="grp" id="g-hornear"><div class="wrap"><h2>🍪 Para hornear</h2><div class="sub"><a href="#cortadores">🍪 Cortadores de galletas</a></div></div></div>
+  <section class="sec" id="cortadores" style="padding-top:6px">
+    <div class="prod" data-name="Cortadores de galletas navideñas" data-price="160" data-unit="" data-units="">
+      <div class="gal">
+        <div class="main" style="aspect-ratio:4/3"><img loading="lazy" decoding="async" class="mainImg" src="img/cortadores.jpg" alt="13 cortadores de galletas navideños en rosa y beige con sello: corazón, bota, copo, Santa, arbolito, gorro, bastón, guante, regalo, casita, muñeco de nieve, estrella y muñeco de jengibre"></div>
+      </div>
+      <div class="info">
+        <span class="badge">Nuevo</span>
+        <h3>Cortadores de galletas con sello</h3>
+        <div class="price"><b>desde $35</b><small>MXN</small></div>
+        <p>Cortan la galleta y le marcan el dibujo al mismo tiempo 🍪✨ 13 diseños navideños para hornear con la familia. ¡Incluyen su mango para presionar!</p>
+        <ul class="feat">
+          <li>Cortador individual: $35 MXN · Casita grande: $60 MXN</li>
+          <li>Set de 6 a elegir: $160 MXN</li>
+          <li>Set de 8 a elegir: $200 MXN · te ahorras $80</li>
+          <li>Colección completa (13): $350 MXN · te ahorras $130</li>
+          <li>Diseños: Muñeco de jengibre, Regalo, Guante, Gorro de Santa, Corazón, Arbolito, Copo de nieve, Estrella, Bastón, Santa, Muñeco de nieve, Bota, Casita (grande)</li>
+          <li>Lavar a mano con agua tibia, no en lavavajillas. Para uso en temporada</li>
+          <li>Listos de 3 a 5 días después de confirmar tu pedido</li>
+        </ul>
+        <form class="form">
+          <h4>Arma tu pedido</h4>
+          <div class="fld"><span>¿Qué quieres?</span>
+            <div class="opts" role="radiogroup" aria-label="Presentación" data-label="Presentación"><label class="opt"><input type="radio" name="cortipo" value="Set de 6 a elegir" data-price="160" checked><span>Set de 6 a elegir · $160</span></label><label class="opt"><input type="radio" name="cortipo" value="Set de 8 a elegir" data-price="200"><span>Set de 8 a elegir · $200</span></label><label class="opt"><input type="radio" name="cortipo" value="Colección completa (13)" data-price="350"><span>Colección completa 13 · $350</span></label><label class="opt"><input type="radio" name="cortipo" value="Cortadores sueltos" data-price="35" data-suelto="1"><span>Sueltos · $35 c/u</span></label><label class="opt"><input type="radio" name="cortipo" value="Cortador casita (grande)" data-price="60"><span>Casita grande · $60</span></label></div>
+          </div>
+          <div class="fld dzf"><span>¿Cuáles diseños? <small class="dzc"></small></span>
+            <div class="opts dz" role="group" aria-label="Diseños"><label class="opt"><input type="checkbox" name="cordis" value="Muñeco de jengibre"><span>Muñeco de jengibre</span></label><label class="opt"><input type="checkbox" name="cordis" value="Regalo"><span>Regalo</span></label><label class="opt"><input type="checkbox" name="cordis" value="Guante"><span>Guante</span></label><label class="opt"><input type="checkbox" name="cordis" value="Gorro de Santa"><span>Gorro de Santa</span></label><label class="opt"><input type="checkbox" name="cordis" value="Corazón"><span>Corazón</span></label><label class="opt"><input type="checkbox" name="cordis" value="Arbolito"><span>Arbolito</span></label><label class="opt"><input type="checkbox" name="cordis" value="Copo de nieve"><span>Copo de nieve</span></label><label class="opt"><input type="checkbox" name="cordis" value="Estrella"><span>Estrella</span></label><label class="opt"><input type="checkbox" name="cordis" value="Bastón"><span>Bastón</span></label><label class="opt"><input type="checkbox" name="cordis" value="Santa"><span>Santa</span></label><label class="opt"><input type="checkbox" name="cordis" value="Muñeco de nieve"><span>Muñeco de nieve</span></label><label class="opt"><input type="checkbox" name="cordis" value="Bota"><span>Bota</span></label></div>
+            <small class="ferr" hidden></small>
+          </div>
+          <div class="fld"><span>Cantidad</span>
+            <div class="qty"><button type="button" class="menos" aria-label="Quitar uno">−</button><input class="cant" type="number" min="1" max="99" value="1" inputmode="numeric" aria-label="Cantidad"><button type="button" class="mas" aria-label="Agregar uno">+</button></div>
+          </div>
+          <div class="sum"><div><small class="det">1 × $160 MXN</small></div><b class="total">$160 MXN</b></div>
+          <button class="btn red" type="submit">🍪 Pedir mis cortadores</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:34px">
+    <div class="sh"><h2>¿Cómo pido?</h2><p>Es muy fácil y te atendemos por mensaje.</p></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>Elige tus colores</b><p>Escoge tu pieza, sus colores y cuántas quieres.</p></div></div>
+      <div class="step"><span class="n">2</span><div><b>Mándanos tu mensaje</b><p>Te lo dejamos listo para enviarlo por Instagram, Facebook o WhatsApp.</p></div></div>
+      <div class="step"><span class="n">3</span><div><b>Confirma y paga</b><p>En Colima 50% de anticipo. Si eres de otro estado, pago del 100% y te lo enviamos por paquetería.</p></div></div>
+    </div>
+    <div class="note">🎁 <b>Pide con tiempo:</b> en temporada navideña hay muchos pedidos, así que entre más pronto nos escribas, mejor.</div>
+  </section>
+
+</main>
+
+<footer>Printora · Impresión 3D personalizada · Colima, México · @printora.mx<br><a href="index.html">Ver catálogo completo</a> · <a href="aviso-privacidad.html">Aviso de privacidad</a></footer>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="shT">
+  <div class="box">
+    <button class="x" id="shX" type="button" aria-label="Cerrar">✕</button>
+    <h3 id="shT">¡Tu pedido está listo! 🎄</h3>
+    <p style="margin:0;font-size:14.5px">Copia tu mensaje y mándanoslo por Instagram, Facebook o WhatsApp.</p>
+    <textarea id="msg" aria-label="Tu mensaje"></textarea>
+    <button class="btn red" id="copy" type="button" style="width:100%">📋 Copiar mi mensaje</button>
+    <div class="ok" id="ok" hidden>✅ <b>¡Copiado!</b> Ahora abre el chat, pégalo y envíalo 💜</div>
+    <div class="go">
+      <a class="btn ig" href="https://ig.me/m/printora.mx" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+      <a class="btn fb" href="https://m.me/printora.mx" target="_blank" rel="noopener noreferrer">💬 Facebook</a>
+      <a class="btn wa" href="https://wa.me/523121144641" target="_blank" rel="noopener noreferrer" style="grid-column:1/-1">🟢 WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const W=[["P","#1f4d3a","#c9a03b","#1d2a24"],["R","#b3262e","#f4ead8","#b3262e"],["I","#c9a03b","#1f4d3a","#f1d68a"],["N","#1f4d3a","#f4ead8","#1f4d3a"],["T","#b3262e","#c9a03b","#1d2a24"],["O","#c9a03b","#b3262e","#fff"],["R","#1f4d3a","#f4ead8","#b3262e"],["A","#b3262e","#1f4d3a","#f1d68a"]];
+$("#word").innerHTML=W.map(([ch,m,c,l])=>`<div class="blk" style="--m:${m};--c:${c};--l:${l}"><span>${ch}</span></div>`).join("");
+const fmt=n=>{n=Math.round(n*100)/100;return "$"+n.toLocaleString("es-MX",Number.isInteger(n)?{maximumFractionDigits:0}:{minimumFractionDigits:2,maximumFractionDigits:2})+" MXN";};
+const splitNames=v=>String(v||"").split(/[,;\n]|\s+y\s+/i).map(x=>x.trim()).filter(Boolean);
+const vis=el=>!el.closest("[hidden]");
+document.querySelectorAll(".prod").forEach(pr=>{
+  const name=pr.dataset.name, u1=pr.dataset.unit, u2=pr.dataset.units;
+  const info=pr.querySelector(".info"), form=pr.querySelector("form"), feat=info.querySelector(".feat");
+  /* tarjeta compacta: detalles y formulario se abren con un botón */
+  form.noValidate=true;const more=document.createElement("div");more.className="more";if(feat)more.appendChild(feat);more.appendChild(form);
+  const tg=document.createElement("button");tg.type="button";tg.className="btn tgl";tg.setAttribute("aria-expanded","false");
+  info.appendChild(tg);info.appendChild(more);
+  const mImg=pr.querySelector(".mainImg");
+  const setOpen=(o,scroll)=>{const wasC=pr.classList.contains("closed");pr.classList.toggle("closed",!o);
+    if(mImg){const src=mImg.getAttribute("src");if(o)mImg.src=src.replace("img/th/","img/");else if(innerWidth<=760&&!/img\/th\//.test(src))mImg.src=src.replace("img/","img/th/");}tg.setAttribute("aria-expanded",String(o));tg.innerHTML=o?"Ocultar opciones <span aria-hidden=\"true\">▴</span>":"Ver opciones y pedir <span aria-hidden=\"true\">▾</span>";
+    if(!o&&!wasC&&scroll)pr.scrollIntoView({behavior:"smooth",block:"start"});if(o&&wasC){const t=pr.querySelector("input.txt");if(t)t.dispatchEvent(new Event("input"));if(scroll)setTimeout(()=>pr.scrollIntoView({behavior:"smooth",block:"start"}),30);}};
+  setOpen(false);
+  tg.addEventListener("click",()=>setOpen(pr.classList.contains("closed"),true));
+  pr.querySelector("h3").addEventListener("click",()=>{if(pr.classList.contains("closed"))setOpen(true,true);});
+  pr.querySelector(".main").addEventListener("click",()=>{if(pr.classList.contains("closed"))setOpen(true,true);});
+  pr._open=()=>setOpen(true,false);
+
+  const syncMini=()=>{const pm=pr.querySelector(".promo-mini");if(!pm)return;const m=pr.querySelector("input[data-mini]");pm.hidden=!(m&&m.checked);};
+  const priceOf=()=>{syncMini();const cs=[...pr.querySelectorAll("input[data-price]:checked")].filter(vis);const c=cs[cs.length-1];return c?+c.dataset.price:+pr.dataset.price;};
+  const th=pr.querySelector(".thumbs"), mi=pr.querySelector(".mainImg");
+  if(th)th.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;mi.src=b.dataset.src;mi.alt=b.dataset.alt;th.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));});
+  {const sb=form.querySelector('button[type="submit"]');const cb=document.createElement("button");cb.type="submit";cb.className="btn pc-addbtn";cb.setAttribute("data-cart","");cb.textContent="🛒 Agregar al carrito y seguir viendo";cb.style.cssText="background:transparent;color:var(--pino);box-shadow:inset 0 0 0 2px var(--line);margin-top:8px;width:100%";sb.after(cb);}
+  pr.querySelectorAll("input[data-img]").forEach(r=>r.addEventListener("change",()=>{if(!r.checked||!mi)return;mi.src=r.dataset.img;if(th)th.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.src===r.dataset.img)));}));
+  const cant=pr.querySelector(".cant"), qfld=cant.closest(".fld");
+  const q=()=>Math.max(1,Math.min(99,parseInt(cant.value,10)||1));
+
+  /* nombres: cada nombre es una pieza */
+  const txt=pr.querySelector('input.txt[data-label^="Nombre"]');
+  let nh=null;
+  if(txt){txt.required=true;nh=document.createElement("small");nh.className="nhint";nh.setAttribute("aria-live","polite");txt.after(nh);
+    const er=document.createElement("small");er.className="ferr";er.hidden=true;nh.after(er);}
+  const isPromo3=()=>{const p=pr.querySelector('input[name="enompromo"]:checked');return !!(p&&vis(p)&&/Promo 3/.test(p.value));};
+  const needQ=()=>{if(!txt)return 1;const n=splitNames(txt.value).length;if(!n)return 1;return isPromo3()?Math.ceil(n/3):n;};
+  /* promo mini: sugerencia */
+  const pm=pr.querySelector(".promo-mini");let ph=null;
+  if(pm){ph=document.createElement("div");ph.className="phint";pm.appendChild(ph);
+    ph.addEventListener("click",e=>{if(e.target.closest("[data-usepromo]")){const r=pr.querySelector('input[name="enompromo"][value^="Promo 3"]');r.checked=true;r.dispatchEvent(new Event("change",{bubbles:true}));}});}
+  /* cortadores: diseños con casillas */
+  const dz=pr.querySelector(".dz"), dzf=dz&&dz.closest(".fld"), dzc=dzf&&dzf.querySelector(".dzc");
+  const corTipo=()=>{const c=pr.querySelector('input[name="cortipo"]:checked');return c?c.value:"";};
+  const dzSel=()=>dz?[...dz.querySelectorAll("input:checked")].map(x=>x.value):[];
+  const dzNeed=()=>{const t=corTipo();return /^Set de 6/.test(t)?6:/^Set de 8/.test(t)?8:/sueltos/i.test(t)?-1:0;};
+  const syncDz=()=>{if(!dz)return;const need=dzNeed();dzf.hidden=need===0;const sel=dzSel();
+    dz.querySelectorAll("input").forEach(x=>{x.disabled=need>0&&!x.checked&&sel.length>=need;x.closest(".opt").classList.toggle("off",x.disabled);});
+    dzc.textContent=need>0?`· elegiste ${sel.length} de ${need}`:need===-1?`· elegiste ${sel.length}`:"";
+    qfld.hidden=need===-1; if(need===-1)cant.value=Math.max(1,sel.length);};
+
+  let lastNeed=1;
+  const upd=()=>{syncDz();syncMini();
+    if(txt){const need=needQ();if(need!==lastNeed){cant.value=need;lastNeed=need;}else if(q()<need)cant.value=need;const n=splitNames(txt.value).length;const uu=isPromo3()?"promo":(u1||"pieza");
+      nh.textContent=n>1?(isPromo3()?`✔ ${n} nombres = ${need} promo${need>1?"s":""} de 3 llaveros${n%3?` · aún puedes agregar ${3-n%3} nombre${3-n%3>1?"s":""} sin costo extra 😉`:""}`:`✔ ${n} nombres = ${need} ${need===1?(u1||"pieza"):(u2||"piezas")}. Cada nombre es una pieza.`):"Si son varios, sepáralos con comas: cada nombre es una pieza.";}
+    if(ph){const single=pr.querySelector('input[name="enompromo"]:checked');const sv=single&&!/Promo 3/.test(single.value);const n=q();
+      ph.innerHTML=sv?(n>=3?`💡 Con ${n} llaveros te conviene la promo: <b>$80 cada 3</b>. <button type="button" class="lnk" data-usepromo>Usar promo</button>`:`💡 Llévate <b>3 llaveros mini por $80</b> y ahorra $10. <button type="button" class="lnk" data-usepromo>Usar promo</button>`):"";}
+    const n=q(),price=priceOf();pr.querySelector(".det").textContent=`${n}${u1?" "+(n===1?u1:u2):""} × ${fmt(price)}`;pr.querySelector(".total").textContent=fmt(n*price);};
+  pr.querySelectorAll("input[type=radio],input[type=checkbox]").forEach(r=>r.addEventListener("change",()=>{clearErr();upd();}));
+  pr.querySelector(".menos").onclick=()=>{const need=needQ();if(q()-1<need&&txt&&splitNames(txt.value).length>1){toast2("Quita un nombre para bajar la cantidad");return;}cant.value=Math.max(1,q()-1);upd();};
+  pr.querySelector(".mas").onclick=()=>{cant.value=Math.min(99,q()+1);upd();};
+  cant.addEventListener("input",upd);cant.addEventListener("change",()=>{cant.value=Math.max(q(),needQ());upd();});
+  if(txt)txt.addEventListener("input",()=>{clearErr();upd();});
+
+  const errEl=()=>txt?txt.parentNode.querySelector(".ferr"):dzf?dzf.querySelector(".ferr"):null;
+  function clearErr(){const e=errEl();if(e)e.hidden=true;if(txt)txt.classList.remove("bad");if(dz)dz.classList.remove("bad");}
+  function fail(msg,el){const e=errEl();if(e){e.textContent=msg;e.hidden=false;}if(el)el.classList.add("bad");if(pr.classList.contains("closed"))setOpen(true,false);(el||e).scrollIntoView({behavior:"smooth",block:"center"});if(el&&el.focus)setTimeout(()=>el.focus({preventScroll:true}),350);}
+  const validate=()=>{
+    if(txt&&!splitNames(txt.value).length){fail(/mascota/i.test(txt.getAttribute("aria-label")||"")?"✍️ Escribe el nombre de tu mascota (o varios separados con comas).":"✍️ Escribe el nombre que llevará (o varios separados con comas).",txt);return false;}
+    if(dz){const need=dzNeed(),sel=dzSel().length;
+      if(need>0&&sel!==need){fail(`🍪 Elige ${need} diseños para tu set (llevas ${sel}).`,dz);return false;}
+      if(need===-1&&!sel){fail("🍪 Elige al menos un diseño.",dz);return false;}}
+    return true;};
+
+  form.addEventListener("submit",e=>{e.preventDefault();upd();if(!validate())return;const n=q();
+    const txts=[...pr.querySelectorAll("input.txt")].map(t=>t.value.trim()?`\n   ${t.dataset.label}: ${splitNames(t.value).join(", ")}`:"").join("");
+    const dzs=dz&&!dzf.hidden&&dzSel().length?`\n   Diseños: ${dzSel().join(", ")}`:"";
+    const opts=txts+dzs+[...pr.querySelectorAll(".opts:not(.dz)")].filter(vis).map(g=>{const c=g.querySelector("input:checked");return c?`\n   ${g.dataset.label}: ${c.value}`:"";}).join("");
+    const price=priceOf();
+    if(!window.PCart){$("#msg").value=`¡Hola Printora! 🎄 Quiero pedir:\n\n• ${name} × ${n}${opts}\n\nTotal: ${fmt(n*price)}\n\n¿Me ayudas con mi pedido? 😊`;$("#ok").hidden=true;$("#sheet").hidden=false;$("#copy").focus();return;}
+    const toCart=e.submitter&&e.submitter.hasAttribute("data-cart");
+    const ch=[...pr.querySelectorAll("input[data-price]:checked")].filter(vis).map(x=>x.value).join(" ");
+    const promo=/set|promo|combo|colecci|pareja/i.test(name+" "+ch);
+    const had=window.PCart.count();
+    window.PCart.add({name:`${name} × ${n}`,lines:opts.split("\n").map(x=>x.trim()).filter(Boolean).map(x=>"• "+x),kind:promo?"promo":"general",qty:n,unit:price,total:n*price},{quiet:!toCart,ifNew:!toCart});
+    if(!toCart)window.PCart.open(had?"list":"send");
+  });
+  upd();
+});
+function toast2(t){const d=document.createElement("div");d.className="pc-toast";d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2600);}
+/* abrir el producto al llegar por un enlace (#arbol, #esfnombre…) */
+const openHash=()=>{const s=location.hash&&document.getElementById(location.hash.slice(1));const p=s&&s.querySelector&&s.querySelector(".prod");if(p&&p._open)p._open();};
+addEventListener("hashchange",openHash);openHash();
+const close=()=>{$("#sheet").hidden=true;};
+$("#shX").onclick=close;$("#sheet").addEventListener("click",e=>{if(e.target===$("#sheet"))close();});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#sheet").hidden)close();});
+$("#copy").onclick=async()=>{const t=$("#msg").value;let done=false;
+  try{await navigator.clipboard.writeText(t);done=true;}catch(_){}
+  if(!done){try{$("#msg").select();done=document.execCommand("copy");}catch(_){}}
+  $("#ok").hidden=!done;if(!done){$("#msg").select();}};
+// --- vista previa de nombres ---
+document.querySelectorAll(".pv").forEach(pv=>{
+  const pr=pv.closest(".prod"), inp=pr.querySelector("input.txt"), note=pv.querySelector(".pv-note");
+  const first=()=>{const v=(inp.value||"").split(/[,\n;]| y /)[0].trim();return v||"Tu nombre";};
+  const multi=()=>/[,;\n]| y /.test(inp.value||"");
+  const COL={"Rojo con nombre blanco":["#c8101a","#ffffff"],"Verde olivo con nombre blanco":["#566852","#ffffff"],"Blanco con nombre rojo":["#f3f1ea","#c8101a"]};
+  const noteTxt=note.textContent, longTxt="Nombre largo: la vista previa lo reduce para que quepa.";
+  const draw=()=>{note.hidden=!multi();note.textContent=noteTxt;
+    if(pv.dataset.pv==="copo"){const t=pv.querySelector(".pv-name"),svg=pv.querySelector("svg");
+      const c=pr.querySelector('input[name="enomcol"]:checked'); const [b,n]=COL[c?c.value:"Rojo con nombre blanco"]||COL["Rojo con nombre blanco"];
+      svg.style.setProperty("--pvc",b); svg.style.setProperty("--pvn",n);
+      t.textContent=first(); t.setAttribute("font-size","34"); t.removeAttribute("textLength"); t.removeAttribute("lengthAdjust"); try{let fs=34;while(t.getComputedTextLength()>176&&fs>12){fs-=1;t.setAttribute("font-size",fs);}if(t.getComputedTextLength()>176){t.setAttribute("textLength","176");t.setAttribute("lengthAdjust","spacingAndGlyphs");note.textContent=multi()?noteTxt+" · "+longTxt:longTxt;note.hidden=false;}}catch(_){}}
+    else{const sp=pv.querySelector(".pv-sname"),st=pv.querySelector(".pv-stage");const W=st.clientWidth||300;
+      sp.textContent=first(); sp.style.transform=""; let fs=W*0.085; sp.style.fontSize=fs+"px"; while(sp.offsetWidth>W*0.225&&fs>8){fs-=0.5;sp.style.fontSize=fs+"px";}
+      if(sp.offsetWidth>W*0.225){const k=Math.max(0.45,W*0.225/sp.offsetWidth);sp.style.transform="translate(-50%,-50%) scaleX("+k+")";note.textContent=multi()?noteTxt+" · "+longTxt:longTxt;note.hidden=false;}}
+  };
+  inp.addEventListener("input",draw); pr.querySelectorAll('input[type=radio]').forEach(r=>r.addEventListener("change",draw));
+  addEventListener("resize",draw); if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+  const im=pv.querySelector("img"); if(im&&!im.complete)im.addEventListener("load",draw); draw();
+});
+})();
+</script>
+<script src="cart.js"></script>
+<button type="button" class="nv-back" id="nvBack" aria-label="Regresar a donde estabas">← Regresar</button>
+<script>(function(){
+var st=[],b=document.getElementById("nvBack");
+function upd(){b.classList.toggle("on",st.length>0||scrollY>400);b.textContent=st.length?"← Regresar":"← Catálogo";}
+function push(){var y=Math.round(scrollY);if(!st.length||Math.abs(st[st.length-1]-y)>40)st.push(y);if(st.length>30)st.shift();upd();}
+document.addEventListener("click",function(e){var t=e.target.closest("a[href^='#'],button");if(!t||t===b)return;
+ if(t.tagName==="A"||/Ver opciones/i.test(t.textContent||""))push();},true);
+b.addEventListener("click",function(){if(st.length){var y=st.pop();scrollTo({top:y,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});setTimeout(upd,400);}else{location.href="index.html";}});
+addEventListener("scroll",upd,{passive:true});upd();
+})();</script>
+
+</body>
+</html>

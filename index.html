@@ -1,0 +1,764 @@
+<!doctype html><html lang="es"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><script>(function(){var N="navidad arbol arbolluz dulcero nacimiento combo sagrada jengibre tejido posarbol renos calendario letrero servilletero esferas esfnombre sueter arbolnombre huellita baston cortadores".split(" ");function go(){var h=(location.hash||"").slice(1);if(N.indexOf(h)>-1)location.replace("navidad.html"+(h==="navidad"?"":"#"+h));}go();addEventListener("hashchange",go);})();</script>
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Printora · Impresión 3D</title>
+<link rel="canonical" href="https://printora.mx/"><meta name="description" content="Impresión 3D en Colima, México: llaveros clicker con nombre, figuras, decoración y regalos personalizados. Elige, personaliza y pide por Instagram."><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:type" content="website"><meta property="og:locale" content="es_MX"><meta property="og:site_name" content="Printora"><meta property="og:title" content="Printora · Impresión 3D"><meta property="og:description" content="Impresión 3D en Colima, México: llaveros clicker con nombre, figuras, decoración y regalos personalizados. Elige, personaliza y pide por Instagram."><meta property="og:url" content="https://printora.mx/"><meta property="og:image" content="https://printora.mx/img/portada.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="claude:search" content="Catálogo en línea de Printora, un taller de impresión 3D: llaveros clicker con nombre, figuras, decoración para el hogar, regalos y piezas personalizadas, con precios en pesos mexicanos. Se elige un producto, se personaliza con colores y se arma un carrito o un mensaje de pedido. Diseño colorido en lila, menta y rosa, parecido a una tienda en línea o catálogo de productos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Fredoka:wght@500;600;700&family=Sniglet:wght@800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: catálogo de tienda — hero con la marca en bloques clicker, filtros por categoría, rejilla de productos, armador de clicker y cómo pedir */
+:root{
+  --bg:#faf5f1; --surface:#ffffff; --ink:#2b2340; --text:#4a4159; --muted:#6f6580; --line:#ebe2ee;
+  --lila:#c8b5e7; --lila-d:#6a3e9f; --menta:#b7e3cd; --menta-d:#2f8a66; --rosa:#f4c9d6; --rosa-d:#b83f73;
+  --chip:#f1eaf6; --shadow:0 1px 0 rgba(43,35,64,.04),0 8px 24px -14px rgba(43,35,64,.25);
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root,:root[data-theme="dark"]{color-scheme:light}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.55;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-family:var(--display);color:var(--ink);margin:0;text-wrap:balance;line-height:1.1}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--lila-d);outline-offset:2px;border-radius:8px}
+
+/* barra */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:10px}
+.mini{display:flex;align-items:center;gap:8px;font:700 20px var(--display);color:var(--ink);text-decoration:none}
+.mini i{width:26px;height:26px;border-radius:8px;background:var(--lila);display:grid;place-items:center;font-style:normal;font-size:14px;box-shadow:inset 0 0 0 3px color-mix(in srgb,var(--lila) 60%,#000 0%),inset 0 0 0 6px var(--rosa)}
+.bar nav{display:flex;gap:4px;flex-wrap:wrap}
+.bar nav a{text-decoration:none;font-weight:700;font-size:14px;padding:6px 10px;border-radius:999px;color:var(--text)}
+.bar nav a:hover{background:var(--chip)}
+@media (max-width:620px){.bar nav a.hide-s{display:none}}
+
+/* hero */
+.hero{padding-block:44px 30px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.eyebrow{font:800 13px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--lila-d)}
+.word{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.blk{--s:62px;width:var(--s);height:var(--s);border-radius:calc(var(--s)*.26);padding:calc(var(--s)*.14);background:var(--m);box-shadow:inset 0 -5px 0 rgba(0,0,0,.08),var(--shadow)}
+.blk>span{display:grid;place-items:center;width:100%;height:100%;border-radius:calc(var(--s)*.17);background:var(--c);font:700 calc(var(--s)*.44) var(--display);color:#2b2340}
+.blk.pop{animation:pop .5s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i)*60ms)}
+@keyframes pop{from{transform:translateY(8px) scale(.9)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.blk.pop{animation:none}}
+.hero h1{font-size:clamp(30px,4.4vw,46px)}
+.hero p.lead{font-size:18px;max-width:34em;margin:12px 0 22px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:14px;padding:12px 18px;font-weight:800;text-decoration:none;font-size:15px}
+.btn.pri{background:var(--lila-d);color:var(--bg)}
+.btn.sec{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn:hover{filter:brightness(1.06)}
+.hero-img{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-width:100%;box-shadow:var(--shadow)}
+.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-img .tag{position:absolute;left:14px;bottom:14px;background:var(--surface);color:var(--ink);border-radius:12px;padding:8px 12px;font-weight:800;font-size:14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;color:var(--muted);font-weight:700}
+.facts span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--menta);margin-right:7px;vertical-align:-1px}
+.facts span:nth-child(2)::before{background:var(--rosa)} .facts span:nth-child(3)::before{background:var(--lila)}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.hero-img{aspect-ratio:16/11}.blk{--s:48px}}
+@media (max-width:420px){.blk{--s:38px}.word{gap:5px}}
+
+/* secciones */
+section.sec{padding-block:34px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.sh h2{font-size:clamp(26px,3.2vw,34px)}
+.sh p{margin:6px 0 0;color:var(--muted);max-width:40em}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:0;background:var(--chip);color:var(--text);border-radius:999px;padding:8px 14px;font-weight:800;font-size:14px}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.card .ph{aspect-ratio:4/5;background:var(--chip);overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.card:hover .ph img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.card .ph img{transition:none}}
+.card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cat{font:800 11px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.card h3{font-size:20px}
+.card p{margin:0;font-size:14.5px;color:var(--text)}
+.price{display:flex;align-items:baseline;gap:6px;margin-top:auto;padding-top:8px}
+.price b{font:700 24px var(--display);color:var(--lila-d);font-variant-numeric:tabular-nums}
+.price small{color:var(--muted);font-weight:700;font-size:13px}
+.card .ask{margin-top:10px;width:100%;justify-content:center;background:var(--chip);color:var(--ink)}
+.card .ask:hover{background:var(--lila);filter:none}
+
+/* armador */
+.builder{background:var(--surface);border-radius:28px;box-shadow:var(--shadow);padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media (max-width:820px){.builder{grid-template-columns:1fr}}
+.builder label{font-weight:800;color:var(--ink);font-size:14px;display:block;margin-bottom:6px}
+.builder textarea{width:100%;min-height:120px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px;font:600 16px var(--body);resize:vertical}
+.hint{font-size:13.5px;color:var(--muted);margin:8px 0 0}
+.prev{display:flex;flex-direction:column;gap:10px;min-width:0}
+.prev .row{display:flex;flex-wrap:wrap;gap:5px}
+.prev .blk{--s:40px}
+.tot{margin-top:6px;border-top:2px dashed var(--line);padding-top:12px;display:grid;gap:4px;font-variant-numeric:tabular-nums}
+.tot div{display:flex;justify-content:space-between;gap:10px}
+.tot .big{font:700 26px var(--display);color:var(--ink)}
+.note{background:var(--chip);border-radius:12px;padding:8px 12px;font-size:13.5px;font-weight:700;color:var(--rosa-d)}
+
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.step .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font:700 20px var(--display);color:#2b2340;margin-bottom:10px}
+.step h3{font-size:19px;margin-bottom:6px}
+.step p{margin:0;font-size:14.5px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+@media (max-width:620px){.pay{grid-template-columns:1fr}}
+.pay div{border-radius:20px;padding:16px 18px;box-shadow:inset 0 0 0 2px var(--line)}
+.pay b{display:block;font:600 19px var(--display);color:var(--ink);margin-bottom:4px}
+
+/* contacto */
+.contact{background:var(--ink);color:var(--bg);border-radius:28px;padding:28px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.contact h2{color:var(--bg);font-size:clamp(24px,3vw,32px)}
+.contact p{margin:6px 0 0;opacity:.85}
+.contact .btn.sec{background:var(--bg);color:var(--ink);box-shadow:none}
+footer{padding-block:26px 40px;color:var(--muted);font-size:13.5px;text-align:center}
+
+/* modal pedir */
+.sheet{position:fixed;inset:0;background:rgba(20,16,28,.5);display:grid;place-items:center;padding:16px;z-index:50}
+.sheet .box{background:var(--surface);border-radius:24px;max-width:480px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.sheet h3{font-size:22px;margin-bottom:6px}
+.sheet textarea{width:100%;min-height:130px;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px;font:600 16px var(--body);margin:10px 0}
+.sheet .row{display:flex;gap:8px;flex-wrap:wrap}
+.sheet .x{float:right;border:0;background:var(--chip);color:var(--ink);border-radius:10px;width:34px;height:34px;font-weight:800}
+.sheet[hidden]{display:none}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card .bd{padding:10px 12px 12px}.card h3{font-size:16.5px}.card p{font-size:13px}.price b{font-size:19px}.card .ask{padding:9px 10px;font-size:13.5px}}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:800;z-index:60}
+
+.perks{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.perks li{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;color:var(--ink)}
+.hero-min .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pasos{list-style:none;padding:0;margin:12px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pasos li{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border-radius:14px;padding:12px;font-size:14px;line-height:1.4}
+.pasos li span{flex:0 0 28px;height:28px;border-radius:9px;background:var(--lila);color:var(--ink);display:grid;place-items:center;font:700 15px var(--display)}
+.pasos li b{display:block;font-size:15px;margin-bottom:2px}
+.aviso .sig{margin-top:12px}.lnk{background:none;border:0;padding:0;color:var(--lila-d);font-weight:800;text-decoration:underline;font-size:inherit}
+@media (max-width:720px){.pasos{grid-template-columns:1fr;gap:8px}.perks{display:grid;grid-template-columns:1fr 1fr;gap:6px}.perks li{font-size:12.5px;padding:6px 9px;border-radius:12px}.hero-min .cta .btn{flex:1 1 0!important;padding:12px 10px!important;justify-content:center}}
+.aviso{background:var(--chip);border:2px solid var(--lila);border-radius:20px;padding:16px 18px;margin:0 0 20px}
+.aviso b{color:var(--ink);font-family:var(--display);font-size:17px}
+.aviso p{margin:6px 0 0;font-size:15px;line-height:1.5}
+.aviso .sig b{font-size:15px;color:var(--lila-d)}
+@media (max-width:620px){.aviso{padding:14px 15px;border-radius:18px}.aviso p{font-size:14px}}
+/* ===== Versión mobile ===== */
+.fab{display:none}
+@media (max-width:620px){
+  body{font-size:15px}
+  .wrap{padding-inline:16px}
+  .bar .wrap{padding-block:8px}
+  .mini{font-size:18px}
+  .bar nav{flex-wrap:nowrap;gap:2px}
+  .bar nav a{font-size:13px;padding:6px 8px;white-space:nowrap}
+  .hero{padding-block:24px 10px;gap:22px}
+  .eyebrow{font-size:11px}
+  .word{margin:10px 0 14px}
+  .hero h1{font-size:32px}
+  .hero p.lead{font-size:16px;margin:10px 0 18px}
+  .cta .btn{flex:1 1 100%;justify-content:center;padding:14px 18px}
+  .facts{gap:6px 14px;font-size:13px;margin-top:16px}
+  .hero-img{aspect-ratio:4/3;border-radius:22px}
+  .hero-img .tag{font-size:13px;left:10px;bottom:10px;right:10px;text-align:center}
+  section.sec{padding-block:22px}
+  .sh{margin-bottom:12px}
+  .sh h2{font-size:26px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;margin-inline:-16px;padding:2px 16px 8px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:none;white-space:nowrap;scroll-snap-align:start;font-size:13px;padding:8px 13px}
+  .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .card{border-radius:18px}
+  .card .bd{padding:10px 11px 12px;gap:4px}
+  .card h3{font-size:16px}
+  .card p{font-size:13px;line-height:1.4}
+  .card .btn,.card button{font-size:13px;padding:10px 8px}
+  .fab{display:flex;position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:30;justify-content:center;align-items:center;gap:8px;background:var(--lila-d);color:var(--bg);font-weight:800;text-decoration:none;border-radius:16px;padding:14px;box-shadow:0 10px 24px -10px rgba(43,35,64,.55)}
+  footer{padding-bottom:90px!important;font-size:13px}
+}
+@media (max-width:620px){.price{flex-wrap:wrap;gap:0 6px}.price small{font-size:12px}}
+@media (max-width:340px){.grid{grid-template-columns:1fr}}
+.palbox>summary{list-style:none;display:inline-flex;align-items:center;gap:8px;cursor:pointer;font:700 16px var(--body);color:var(--lila-d);background:var(--chip);border:2px solid var(--lila);border-radius:999px;padding:10px 20px;margin-bottom:14px}
+.palbox>summary::-webkit-details-marker{display:none}.palbox>summary:hover{background:var(--lila)}
+.palbox .ps-c{display:none}.palbox[open] .ps-o{display:none}.palbox[open] .ps-c{display:inline}
+.pal{background:var(--surface);border-radius:28px;box-shadow:var(--shadow);padding:22px}
+.pal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.sw{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:14px;padding:8px 10px 8px 8px;min-width:0}
+.sw i{flex:0 0 40px;height:40px;border-radius:11px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.10),inset 0 -4px 0 rgba(0,0,0,.10)}
+.sw b{display:block;font:700 15px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.sw span{display:block;font-size:13.5px;font-weight:700;color:var(--text);line-height:1.2}
+.pal .hint{margin-top:14px}
+@media (max-width:560px){.pal{padding:16px}.pal-grid{grid-template-columns:1fr 1fr;gap:8px}.sw i{flex-basis:34px;height:34px}}
+.cur{font:800 .5em var(--body);font-style:normal;letter-spacing:.06em;margin-left:4px;color:var(--muted);vertical-align:.25em}
+/* ficha de producto */
+.card .ph{position:relative;cursor:zoom-in;border:0;padding:0;display:block;width:100%}
+.card .ph .more{position:absolute;right:8px;bottom:8px;background:var(--surface);color:var(--ink);border-radius:999px;padding:3px 10px;font:800 12px var(--body);box-shadow:var(--shadow)}
+.card h3 button{all:unset;cursor:pointer}
+.ficha{position:fixed;inset:0;z-index:40;background:rgba(20,16,28,.55);display:grid;place-items:center;padding:16px}
+.ficha[hidden]{display:none}
+.fbox{background:var(--surface);border-radius:26px;width:min(980px,100%);max-height:calc(100dvh - 32px);overflow:auto;display:grid;grid-template-columns:1fr 1fr;box-shadow:0 20px 60px rgba(0,0,0,.35);position:relative}
+.fgal{background:var(--chip);padding:16px;display:flex;flex-direction:column;gap:10px;position:sticky;top:0;align-self:start}
+.fmain{border-radius:18px;overflow:auto;background:var(--bg);aspect-ratio:4/5;display:grid;place-items:center;cursor:zoom-in}
+.fmain{position:relative}
+.fmain img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;display:block}
+.fmain.zoom{cursor:zoom-out;place-items:start;display:block}
+.fmain.zoom img{position:static;max-width:none;margin:0 auto}
+.fthumbs{display:flex;gap:8px;flex-wrap:wrap}
+.fthumbs button{border:0;padding:0;width:64px;height:64px;border-radius:12px;overflow:hidden;opacity:.6;box-shadow:inset 0 0 0 2px var(--line)}
+.fthumbs button[aria-pressed="true"]{opacity:1;outline:3px solid var(--lila-d);outline-offset:1px}
+.fthumbs img{width:100%;height:100%;object-fit:contain;display:block;background:#f3ede2}
+.fgal .hint{margin:0;text-align:center}
+.finfo{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.finfo h3{font-size:clamp(24px,3vw,30px);padding-right:40px}
+.finfo>p{margin:0}
+.ficha .x{position:absolute;right:12px;top:12px;z-index:2;border:0;background:var(--surface);color:var(--ink);border-radius:12px;width:38px;height:38px;font-weight:800;box-shadow:var(--shadow)}
+.fform{display:grid;gap:12px;margin-top:6px;border-top:2px dashed var(--line);padding-top:14px}
+.fform h4{margin:0;font:700 18px var(--display);color:var(--ink)}
+.fld[hidden]{display:none!important}
+.fld{display:grid;gap:5px;min-width:0}
+.fld>span{font-weight:800;font-size:14px;color:var(--ink)}
+.fld>span small{font-weight:600;color:var(--muted)}
+.fld input,.fld select,.fld textarea{width:100%;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;font:600 16px var(--body);min-width:0}
+.fld textarea{min-height:76px;resize:vertical}
+.fld .colrow{display:flex;gap:8px;align-items:center}
+.fld .colrow i{flex:0 0 40px;height:40px;border-radius:11px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.12),inset 0 -4px 0 rgba(0,0,0,.1);background:repeating-linear-gradient(45deg,var(--chip) 0 6px,var(--bg) 6px 12px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fprev{display:flex;flex-wrap:wrap;gap:5px}.fprev .blk{--s:40px}
+.fprev:has(.bubrow){container-type:inline-size;display:block}
+.fprev:has(.b3w){display:block}
+.bubrow{width:100%;min-width:0;max-width:100%;display:flex;justify-content:center;align-items:flex-end;flex-wrap:nowrap;gap:.05em;padding:18px 10px 14px;border-radius:18px;background:linear-gradient(180deg,#f7f1fb 0%,#efe6f5 62%,#d9c7a8 62%,#cdb894 100%);font-size:min(70px,calc((100cqw - 24px) / (var(--n,4) * .82)));overflow:hidden;min-height:110px}
+.bub{font-family:Sniglet,Fredoka,var(--display),sans-serif;font-weight:800;line-height:1.05;letter-spacing:0;color:var(--c);
+  background:radial-gradient(ellipse 60% 45% at 38% 28%,rgba(255,255,255,.8),rgba(255,255,255,0) 60%),linear-gradient(180deg,var(--c),var(--c));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  filter:drop-shadow(0 .035em 0 var(--d)) drop-shadow(0 .035em 0 var(--d)) drop-shadow(0 .08em .06em rgba(0,0,0,.25))}
+.b3w{width:100%;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,#f6f1fa 0%,#efe7f4 55%,#e9dfe9 100%);touch-action:pan-y;min-height:150px}
+.b3w canvas{display:block;cursor:grab}
+.bubcap{width:100%;flex:1 1 100%;text-align:center;font-size:12.5px;color:var(--muted);font-weight:700;margin-top:4px}
+.fsum{background:var(--chip);border-radius:16px;padding:12px 14px;display:grid;gap:2px}
+.fsum .big{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font:700 24px var(--display);color:var(--ink);font-variant-numeric:tabular-nums}
+.fsum small{color:var(--muted);font-weight:700;font-size:13px}
+.fform .btn.pri{justify-content:center}
+.fpal{font-size:13.5px;font-weight:700;color:var(--lila-d)}
+@media (max-width:760px){
+ .ficha{padding:0;place-items:end stretch}
+ .fbox{grid-template-columns:1fr;border-radius:24px 24px 0 0;max-height:94dvh}
+ .fgal{position:static;padding:12px}
+ .fmain{aspect-ratio:1/1}
+ .two{grid-template-columns:1fr}
+}
+.shsteps{margin:4px 0 2px;padding-left:20px;font-size:14.5px;display:grid;gap:2px}
+.shbtns{display:grid;gap:8px}.shbtns .big{justify-content:center;padding:14px 18px;font-size:16px}.shbtns .fb{background:var(--ink)}.shbtns .sec{justify-content:center}
+.faq{display:grid;gap:10px}
+.faq details{background:var(--surface);border-radius:18px;box-shadow:var(--shadow);padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;font:600 18px var(--display);color:var(--ink);padding:16px 30px 16px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font:700 24px var(--display);color:var(--lila-d)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;font-size:15.5px}
+.cpick{border:2px solid var(--line);border-radius:14px;background:var(--bg)}
+.cpick[open]{border-color:var(--lila)}
+.cpick summary{list-style:none;display:flex;align-items:center;gap:10px;padding:8px 12px 8px 8px;cursor:pointer}
+.cpick summary::-webkit-details-marker{display:none}
+.cpick summary i{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;font:700 18px var(--display);font-style:normal;color:var(--muted);box-shadow:inset 0 0 0 2px rgba(0,0,0,.12),inset 0 -4px 0 rgba(0,0,0,.1);background:repeating-linear-gradient(45deg,var(--chip) 0 6px,var(--surface) 6px 12px)}
+.cpick summary b{flex:1;font-weight:800;color:var(--ink);font-size:15px;min-width:0}
+.cpick summary em{font-style:normal;font-weight:800;font-size:13px;color:var(--lila-d)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;padding:4px 10px 12px}
+.cs{display:grid;justify-items:center;gap:2px;cursor:pointer}
+.cs input{position:absolute;opacity:0;width:1px;height:1px}
+.cs i{width:40px;height:40px;border-radius:11px;box-shadow:inset 0 0 0 2px rgba(0,0,0,.12),inset 0 -4px 0 rgba(0,0,0,.1);display:grid;place-items:center;font:700 18px var(--display);font-style:normal;color:var(--muted)}
+.cs.any i{background:repeating-linear-gradient(45deg,var(--chip) 0 6px,var(--surface) 6px 12px)}
+.cs small{font-weight:800;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cs input:checked+i{outline:3px solid var(--lila-d);outline-offset:2px}
+.cs input:focus-visible+i{outline:3px solid var(--lila-d);outline-offset:2px}
+.fitem{display:grid;gap:12px}
+#fitems{display:grid;gap:14px}
+.fitem+.fitem{border-top:2px dashed var(--line);padding-top:14px}
+.fihead{display:flex;justify-content:space-between;align-items:center}
+.fihead b{font:700 17px var(--display);color:var(--ink)}
+.firm{border:0;background:var(--chip);color:var(--rosa-d);border-radius:10px;padding:6px 12px;font-weight:800;font-size:13.5px}
+.firm[hidden]{display:none}
+.fadd{justify-content:center;border:2px dashed var(--lila)!important;box-shadow:none!important;background:transparent!important;color:var(--lila-d)!important}
+.hero-min{grid-template-columns:1fr!important;padding-block:28px 6px!important}.hero-min .word{margin:10px 0 12px}.hero-min .lead{margin-bottom:0!important}
+@media (max-width:560px){.hero-min{padding-block:18px 0!important}.hero-min .word .blk{--s:40px}.hero-min h1{font-size:28px}.hero-min .lead{font-size:16px}}
+
+.hero2{display:grid!important;grid-template-columns:1fr 1fr!important;gap:40px;align-items:center;padding-block:36px 10px!important}
+.hero2 h1{font-size:clamp(36px,5.2vw,60px)!important;line-height:1.02}
+.hero2 .lead{font-size:clamp(18px,2vw,22px)!important;margin:14px 0 22px!important;max-width:26em}
+.hero2 .word{margin:0 0 16px;flex-wrap:nowrap;gap:6px}.hero2 .word .blk{--s:clamp(30px,4.4vw,52px)}
+.btn.big{font-size:17px;padding:15px 26px;border-radius:16px}
+.collage{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.collage img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block;box-shadow:var(--shadow)}
+.collage img:nth-child(2){margin-top:28px}.collage img:nth-child(4){margin-top:28px}.collage img:nth-child(1),.collage img:nth-child(3){margin-bottom:28px}
+#como .aviso{margin:0}#como .perks{margin:14px 0 0}
+@media (max-width:820px){.hero2{grid-template-columns:1fr!important;gap:20px;padding-block:18px 0!important}
+ .collage{grid-template-columns:repeat(4,1fr);gap:6px}.collage img{border-radius:14px;margin:0!important}
+ .hero2 .cta .btn{flex:1 1 100%;justify-content:center}}
+
+.hero2 .eyebrow{margin-bottom:12px}
+.hero2 h1{font-family:var(--display)!important;font-weight:700}
+.stage{position:relative;background:linear-gradient(160deg,#efe6f7,#f6ecef 55%,#e5f3ec);border-radius:32px;padding:22px}
+.stage .dot{position:absolute;width:38px;height:38px;border-radius:11px;opacity:.85}
+.stage .d1{background:var(--menta);left:-14px;top:38%;transform:rotate(-12deg)}.stage .d2{background:var(--rosa);right:-12px;top:14%;transform:rotate(14deg)}.stage .d3{background:var(--lila);right:18%;bottom:-14px;transform:rotate(8deg)}
+.trust{list-style:none;margin:26px 0 0;padding:16px 10px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 0;border-block:1px solid var(--line)}
+.trust li{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--text);padding:2px 22px}
+.trust li+li{border-left:1px solid var(--line)}.trust span{font-size:18px}
+@media (max-width:820px){.stage{padding:10px;border-radius:20px}.stage .dot{display:none}.trust{display:none}.hero2 .cta{flex-wrap:nowrap!important}.hero2 .cta .btn{flex:1 1 0!important;padding:14px 8px!important;font-size:15px}}
+
+
+/* ficha sin scroll interno: se desliza todo el pop-up */
+.ficha{overflow-y:auto;place-items:start center;padding:32px 16px;scrollbar-width:none}
+.ficha::-webkit-scrollbar,.fmain::-webkit-scrollbar{display:none}
+.fbox{max-height:none!important;overflow:visible!important}
+.fgal{border-radius:26px 0 0 26px;top:0}
+@media (min-width:761px){.fbox{background:linear-gradient(90deg,var(--chip) 50%,var(--surface) 50%)}}
+.fmain{scrollbar-width:none}
+@media (max-width:760px){
+ .ficha{place-items:start stretch!important;padding:6dvh 0 0!important}
+ .fbox{min-height:94dvh;border-radius:24px 24px 0 0}
+ .fgal{border-radius:24px 24px 0 0}
+ .fmain{aspect-ratio:4/3!important}
+ .filters{flex-wrap:wrap!important;overflow:visible!important;margin-inline:0!important;padding:2px 0 6px!important}
+}
+
+/* QA fixes */
+.menu-btn{display:none}
+@media (max-width:620px){
+ .menu-btn{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--chip);color:var(--ink);font-weight:800;font-size:15px;padding:9px 14px;border-radius:12px}
+ .bar .wrap{position:relative}
+ .bar nav{display:none!important}
+ .bar.open nav{display:flex!important;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 12px 24px -12px rgba(43,35,64,.25);padding:6px 12px 12px;gap:2px}
+ .bar.open nav a{font-size:16px!important;padding:12px 10px!important}
+ main{padding-bottom:84px}
+ .toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))!important}
+ .fab.away{opacity:0;pointer-events:none;transform:translateY(20px)}
+ .fab{transition:opacity .2s,transform .2s}
+ .eyebrow{font-size:12px!important}.card .cat{font-size:12px!important}.cur{font-size:11px!important}
+}
+
+/* Mobile menos saturado */
+@media (max-width:620px){
+ .card p,.card .cat{display:none!important}
+ .card .bd{padding:12px 12px 14px!important;gap:6px!important}
+ .card h3{font-size:16px!important;line-height:1.2}
+ .grid{gap:14px!important}
+ section.sec{padding-block:34px!important}
+ .hero2 .eyebrow{display:none}
+ .lead-rest{display:none}
+ .hero2 .cta .btn.pri{display:none!important}
+ .hero2 .cta .btn.sec{flex:1 1 100%!important}
+ .hero2 .lead b{display:block;margin-bottom:4px}
+ .hero2{gap:24px!important}
+ .sh p{font-size:14px}
+}
+
+/* Compu: tarjetas más limpias */
+.card .cat{display:none}
+.card p{display:none!important}.card .bd{gap:8px}
+
+/* pasos para enviar */
+.step{display:flex;gap:12px;align-items:flex-start;background:var(--chip);border-radius:16px;padding:12px 14px}
+.step .sn{flex:0 0 30px;height:30px;border-radius:10px;background:var(--lila);color:var(--ink);display:grid;place-items:center;font:700 16px var(--display)}
+.step .sb{display:grid;gap:8px;flex:1;min-width:0}.step .sb>b{color:var(--ink);font-size:15.5px}.step .small{font-size:14px;line-height:1.45}
+.copybtn{justify-content:center;width:100%}
+.copybtn.done{background:var(--menta-d)!important}
+.two-b{grid-template-columns:1fr 1fr!important}.two-b .btn{display:flex!important;align-items:center;justify-content:center;gap:6px;white-space:nowrap;color:#fff!important;padding:13px 6px!important;font-size:15px!important}
+.btn.wa{background:#128c4a!important}.btn.ig{background:linear-gradient(45deg,#f58529,#dd2a7b 50%,#8134af)}.btn.fb{background:#1877f2!important}
+.step.dim{opacity:.55}
+.copied{background:#e3f5ec;color:#1f5c43;border-radius:14px;padding:10px 14px;font-size:14.5px;animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+
+.pz{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pz figure{margin:0;background:var(--surface);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);min-width:0}
+.pz button{display:block;width:100%;border:0;padding:0;background:var(--chip);aspect-ratio:4/5;cursor:zoom-in;overflow:hidden}
+.pz img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.pz figure:hover img{transform:scale(1.04)}
+.pz figcaption{padding:12px 16px 16px}.pz figcaption b{display:block;font-size:17px}.pz figcaption span{color:var(--muted);font-size:15px}
+.pzhint{display:none;margin:8px 0 0;color:var(--muted);font-size:14px}@media (max-width:820px){.pzhint{display:block}}
+.pzcta{margin-top:18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#pzBox{border:0;padding:0;background:transparent;max-width:min(92vw,620px);max-height:92vh}#pzBox::backdrop{background:rgba(20,16,32,.75)}
+#pzBox img{width:100%;max-height:86vh;object-fit:contain;border-radius:18px;display:block}
+#pzBox .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:14px;border:0;background:#fff;font-size:22px;cursor:pointer}
+@media (max-width:820px){.pz{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}.pz figure{flex:0 0 72%;scroll-snap-align:start}.pz figcaption{padding:10px 12px 12px}.pz figcaption b{font-size:15px}.pz figcaption span{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.pz img{transition:none}}
+.xmas{display:flex;align-items:center;gap:16px;margin:22px 0 0;padding:16px 20px;border-radius:22px;text-decoration:none;color:#fff;background:linear-gradient(120deg,#1f4d3a,#173d2e 60%,#b3262e);box-shadow:0 12px 26px -16px rgba(31,77,58,.8);border:3px solid #c9a03b;position:relative;overflow:hidden}
+.xmas::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 30%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(2px 2px at 40% 75%,rgba(255,255,255,.55) 50%,transparent 51%),radial-gradient(2px 2px at 70% 25%,rgba(255,255,255,.7) 50%,transparent 51%),radial-gradient(2px 2px at 88% 70%,rgba(255,255,255,.55) 50%,transparent 51%)}
+.xmas .xm-ico{font-size:34px;line-height:1}.xmas .xm-t{flex:1;min-width:0;display:grid}.xmas b{font:700 21px var(--display)}.xmas small{font-size:14.5px;opacity:.9}
+.xmas .xm-go{background:#c9a03b;color:#1d2a24;font-weight:800;border-radius:12px;padding:10px 16px;white-space:nowrap;position:relative;z-index:1}
+.xmas:hover .xm-go{background:#f1d68a}
+.bar nav a.xmas-link{background:#1f4d3a;color:#fff}.bar nav a.xmas-link:hover{background:#2e6a50}
+@media (max-width:620px){.xmas{flex-wrap:wrap;gap:10px;padding:14px 16px}.xmas .xm-ico{font-size:28px}.xmas b{font-size:18px}.xmas small{font-size:13.5px}.xmas .xm-go{flex:1 1 100%;text-align:center}}
+@media (max-width:820px){.xmas{display:flex!important}}
+section[id]{scroll-margin-top:72px}
+.menu-btn:focus-visible{outline:3px solid var(--lila-d);outline-offset:2px}
+</style>
+
+<header class="bar"><div class="wrap">
+  <a class="mini" href="#inicio"><i>P</i>printora</a>
+  <button class="menu-btn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">☰ Menú</button>
+  <nav id="mainNav" aria-label="Secciones"><a href="navidad.html" class="xmas-link">🎄 Navidad</a><a href="#productos">Productos</a><a href="#personalizados">Personalizados</a><a href="#como">Cómo pedir</a><a href="#colores">Colores</a><a href="#pedido">Envíos</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main id="inicio">
+<div class="wrap">
+  <section class="hero hero2">
+    <div class="h2txt">
+      <div class="eyebrow">Impresión 3D personalizada · Colima</div>
+      <div class="word" id="heroWord" aria-hidden="true"></div>
+      <h1>Imagina, diseña, imprime</h1>
+      <p class="lead"><b>Tus ideas toman forma en 3D.</b> <span class="lead-rest">Diseñamos e imprimimos objetos personalizados para ti. </span>Elige un producto o cuéntanos tu idea: nosotros la hacemos realidad.</p>
+      <div class="cta"><a class="btn pri big" href="#productos">Ver productos →</a><button class="btn sec big" type="button" data-idea>Tengo una idea</button></div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i>
+      <div class="collage"><img src="img/clicker.jpg" alt="Llaveros clicker con nombres"><img src="img/arbol.jpg" alt="Árboles de Navidad impresos en 3D"><img src="img/joyero2.jpg" alt="Joyeros de ondas en rosa y lila"><img src="img/figura2.jpg" alt="Figura personalizada pintada a mano"></div>
+    </div>
+  </section>
+  <ul class="trust"><li><span>🎨</span>34 colores disponibles</li><li><span>👀</span>Vista previa antes de imprimir</li><li><span>📍</span>Hecho a mano en Colima</li></ul>
+  <a class="xmas" href="navidad.html"><span class="xm-ico" aria-hidden="true">🎄</span><span class="xm-t"><b>Catálogo de Navidad</b><small>Decora y regala esta temporada con piezas navideñas 🎁</small></span><span class="xm-go">Ver catálogo →</span></a>
+</div>
+
+<div class="wrap">
+<section class="sec" id="productos">
+  <div class="sh">
+    <div><h2>Productos</h2><p>Precios en pesos mexicanos (MXN). Los colores los eliges tú de nuestra paleta.</p></div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec" id="personalizados">
+  <div class="sh"><div><h2>Pedidos personalizados</h2><p>Hechos desde cero, a tu medida. Tú nos cuentas tu idea y nosotros la diseñamos e imprimimos.</p></div></div>
+  <div class="pz">
+    <figure><button type="button" data-pz="perso-citra" aria-label="Ver foto: llavero con logo"><img src="img/perso-citra.jpg" alt="Llavero redondo café con el logo de un negocio en amarillo" loading="lazy"></button><figcaption><b>Llavero con tu logo</b><span>Para tu negocio, marca o evento.</span></figcaption></figure>
+    <figure><button type="button" data-pz="perso-kindle" aria-label="Ver foto: base para Kindle"><img src="img/perso-kindle.jpg" alt="Base negra para Kindle con forma de montañas" loading="lazy"></button><figcaption><b>Base para Kindle</b><span>Inspirada en la saga ACOTAR.</span></figcaption></figure>
+    <figure><button type="button" data-pz="perso-mapa" aria-label="Ver foto: cuadro con mapa y coordenadas"><img src="img/perso-mapa.jpg" alt="Cuadro con mapa en relieve, un corazón rojo, nombres, fecha y coordenadas" loading="lazy"></button><figcaption><b>Cuadro con coordenadas</b><span>El mapa de un lugar especial, con nombres y fecha.</span></figcaption></figure>
+  </div>
+  <p class="pzhint">Desliza para ver más →</p><div class="pzcta"><button class="btn pri" type="button" data-idea>Tengo una idea →</button><span class="muted">Mándanos tu idea y te cotizamos 💜</span></div>
+  <dialog id="pzBox" aria-label="Foto ampliada"><img id="pzImg" alt=""><button class="x" type="button" aria-label="Cerrar">×</button></dialog>
+</section>
+
+<section class="sec" id="como">
+  <div class="aviso" role="note">
+    <b>💜 ¿Cómo pido? Es muy fácil</b>
+    <ol class="pasos"><li><span>1</span><div><b>Elige tu producto</b>Toca la foto o "Pedir este".</div></li><li><span>2</span><div><b>Personalízalo</b>Nombre, colores y cantidad. Ves tu precio al momento.</div></li><li><span>3</span><div><b>Mándanos tu mensaje</b>Te lo armamos para enviarlo por Instagram, Facebook o WhatsApp. Te confirmamos y te mandamos la vista previa.</div></li></ol>
+    <ul class="perks"><li>🎨 34 colores a elegir</li><li>👀 Vista previa antes de imprimir</li><li>📦 Envíos a todo México</li><li>💜 Hecho a mano en Colima</li></ul>
+    <p class="sig">¿No ves lo que buscas? <button type="button" class="lnk" data-idea>Cuéntanos tu idea →</button></p>
+  </div>
+</section>
+
+<section class="sec" id="colores">
+  <div class="sh"><div><h2>Paleta de colores</h2><p>Estos son los colores con los que trabajamos. Cada uno tiene un número para que sea fácil pedirlo. Cuando personalizas tu producto solo tocas el color que te guste.</p></div></div>
+  <details class="palbox" id="palBox"><summary><span class="ps-o">🎨 Ver paleta de colores</span><span class="ps-c">Ocultar paleta</span></summary>
+  <div class="pal"><div class="pal-grid" id="palGrid"></div>
+  <p class="hint">Los colores son informativos: el tono real puede variar un poco según la luz y la pantalla.</p></div></details>
+</section>
+
+
+
+<section class="sec" id="pedido">
+  <div class="sh"><div><h2>Pagos y entregas</h2><p>Por el momento solo aceptamos transferencia. Tu pedido está listo de 3 a 5 días después de confirmarlo.</p></div></div>
+  <div class="pay">
+    <div><b>📍 En Colima</b>50% de anticipo para apartar tu pedido y el resto al recibirlo. Te lo entregamos en un punto de encuentro o con repartidor a tu domicilio.</div>
+    <div><b>📦 Envíos a todo México</b>Pago del 100% para comenzar. Cuando tu pedido está listo te cotizamos la paquetería para que elijas con cuál recibirlo.</div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="sh"><div><h2>Preguntas frecuentes</h2><p>Lo que más nos preguntan, en corto.</p></div></div>
+  <div class="faq"><details><summary>¿Cuánto tarda mi pedido?</summary><p>De 3 a 5 días después de confirmar tu pedido. Las figuras personalizadas tardan de 5 a 7 días. Si eres de otro estado, a eso se suma el tiempo de la paquetería.</p></details><details><summary>¿Cómo se paga?</summary><p>Por el momento solo aceptamos transferencia. En Colima pagas 50% de anticipo y el resto al recibir tu pedido. Si eres de otro estado, pagas el 100% para comenzar.</p></details><details><summary>¿Cuánto cuesta el envío?</summary><p>Depende de tu código postal y la paquetería. Cuando tu pedido está listo te cotizamos las opciones, tú eliges con cuál recibirlo y lo pagas aparte.</p></details><details><summary>¿Entregan en Colima?</summary><p>¡Sí! Te lo entregamos en un punto de entrega o con repartidor hasta tu domicilio.</p></details><details><summary>¿Cómo elijo mis colores?</summary><p>Al personalizar tu producto toca el color que te guste de la paleta. Si aún no te decides, déjalo en blanco: después de tu pago te mandamos la paleta y te ayudamos a elegir.</p></details><details><summary>¿Puedo ver cómo quedará antes?</summary><p>Sí. Cuando tu pedido está confirmado te mandamos una vista previa de tu artículo para que veas cómo quedará. En las figuras personalizadas estamos en contacto contigo durante todo el proceso.</p></details><details><summary>¿Hacen pedidos de mayoreo?</summary><p>Sí, tenemos descuentos por cantidad en llaveros y freebies. Escríbenos cuántas piezas necesitas y te pasamos tu cotización.</p></details><details><summary>¿Tienen tienda física?</summary><p>No, somos un emprendimiento sin local. Todos los pedidos se hacen por mensaje en Instagram, Facebook o WhatsApp.</p></details></div>
+</section>
+
+<section class="sec" id="contacto">
+  <div class="contact">
+    <div><h2>¿Lista tu idea? Escríbenos</h2><p>Te respondemos por mensaje directo en Instagram, Facebook o WhatsApp: @printora.mx</p></div>
+    <div class="cta"><a class="btn sec" href="https://ig.me/m/printora.mx" target="_blank" rel="noopener noreferrer">Instagram</a><a class="btn sec" href="https://m.me/printora.mx" target="_blank" rel="noopener noreferrer">Facebook</a><a class="btn sec" href="https://wa.me/523121144641" target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+  </div>
+</section>
+</div>
+</main>
+<a class="fab" href="#contacto">💬 Escríbenos para pedir</a>
+<footer>Printora · Impresión 3D personalizada · Colima, México · @printora.mx · <a href="aviso-privacidad.html">Aviso de privacidad</a></footer>
+
+<div class="ficha" id="ficha" hidden role="dialog" aria-modal="true" aria-labelledby="fT"><div class="fbox"><button class="x" id="fX" type="button" aria-label="Cerrar">✕</button><div id="fbody" style="display:contents"></div></div></div>
+
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="shT">
+  <div class="box">
+    <button class="x" id="shX" type="button" aria-label="Cerrar">✕</button>
+    <h3 id="shT">Pide tu producto</h3>
+    <p id="shSub" style="margin:0;font-size:14.5px">Tu mensaje ya está listo. Puedes cambiarlo si quieres.</p>
+    <textarea id="shMsg" aria-label="Tu mensaje de pedido"></textarea>
+    <div class="step" id="st1"><span class="sn">1</span><div class="sb"><b>Copia tu mensaje</b><button class="btn pri big copybtn" id="shCopy" type="button">📋 Copiar mi mensaje</button></div></div>
+    <div class="copied" id="shOk" hidden>✅ <b>¡Listo, tu mensaje está copiado!</b> Ahora ábrelo en el chat 👇</div>
+    <div class="step" id="st2"><span class="sn">2</span><div class="sb"><b>Abre nuestro chat</b><div class="shbtns two-b"><a class="btn big ig" data-go href="https://ig.me/m/printora.mx" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a class="btn big fb" data-go href="https://m.me/printora.mx" target="_blank" rel="noopener noreferrer">💬 Facebook</a><a class="btn big wa" data-go href="https://wa.me/523121144641" target="_blank" rel="noopener noreferrer" style="grid-column:1/-1">🟢 WhatsApp</a></div></div></div>
+    <div class="step"><span class="sn">3</span><div class="sb"><b>Pega y envía</b><span class="small">En el chat, <b>mantén presionado</b> donde se escribe, toca <b>Pegar</b> y envíalo 💜</span></div></div>
+  </div>
+</div>
+
+<script>
+(()=>{
+const $=s=>document.querySelector(s);
+const bar=document.querySelector(".bar"),mb=document.querySelector(".menu-btn");
+if(mb){const setM=o=>{bar.classList.toggle("open",o);mb.setAttribute("aria-expanded",String(o));mb.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú");mb.textContent=o?"✕ Cerrar":"☰ Menú";};
+ mb.addEventListener("click",()=>setM(!bar.classList.contains("open")));
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&bar.classList.contains("open")){setM(false);mb.focus();}});
+ document.querySelectorAll("#mainNav a").forEach(a=>a.addEventListener("click",()=>setM(false)));}
+const fab=document.querySelector(".fab"),ct=document.querySelector("#contacto");
+if(fab&&ct&&"IntersectionObserver" in window)new IntersectionObserver(es=>es.forEach(x=>fab.classList.toggle("away",x.isIntersecting)),{threshold:0.1}).observe(ct);
+const openPal=()=>{const d=document.getElementById("palBox");if(d)d.open=true;};
+document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest('a[href="#colores"]'))openPal();},true);
+if(location.hash==="#colores")openPal();addEventListener("hashchange",()=>{if(location.hash==="#colores")openPal();});
+const noAcc=s=>String(s||"").normalize("NFD").replace(/([nN])\u0303/g,"$1\u0000").replace(/[\u0300-\u036f]/g,"").replace(/([nN])\u0000/g,"$1\u0303").normalize("NFC");
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=[["#c8b5e7","#f4c9d6"],["#b7e3cd","#c8b5e7"],["#f4c9d6","#ffffff"],["#c8b5e7","#b7e3cd"],["#b7e3cd","#f4c9d6"],["#f4c9d6","#c8b5e7"],["#c8b5e7","#ffffff"],["#b7e3cd","#f4c9d6"]];
+if($("#heroWord"))$("#heroWord").innerHTML=[..."PRINTORA"].map((ch,i)=>`<div class="blk pop" style="--i:${i};--m:${P[i][0]};--c:${P[i][1]}"><span>${ch}</span></div>`).join("");
+
+const PR=[
+ {c:"Llaveros",n:"Llavero Clicker",d:"Tu nombre en bloquecitos que hacen click, con los colores y la combinación que quieras.",p:"$25",u:"por bloque desde 4",img:"clicker"},
+ {c:"Decoración y hogar",n:"Letras Burbuja",d:"Letras gorditas para formar tu nombre o palabra. En 8, 10 o 12 cm y se sostienen solas.",p:"desde $75",u:"cada letra",img:"burbuja"},
+ {c:"Decoración y hogar",n:"Lámpara",d:"Pantalla ondulada con luz blanca suave. Incluye foco, lista para conectar.",p:"$300",u:"con foco",img:"lampara"},
+ {c:"Decoración y hogar",n:"Macetas individuales",d:"Para suculentas: espiral morada $80 MXN, acanalada beige $100 MXN o carita rosa $120 MXN.",p:"desde $80",u:"",img:"macetas"},
+ {c:"Decoración y hogar",n:"Posavasos",d:"Monstera o Boho, con su base para guardarlos. Tú eliges los colores.",p:"desde $200",u:"set de 4",img:"posavasos"},
+ {c:"Decoración y hogar",n:"Bandeja Organizadora",d:"Para tus aretes y accesorios. En forma de nube, estrella o flor.",p:"$80",u:"cada una",img:"bandeja"},
+ {c:"Decoración y hogar",n:"Joyero Ondas",d:"Charolita con orilla de ondas para tus anillos, aretes y pulseras. Color a elegir.",p:"$85",u:"cada uno",img:"joyero"},
+ {c:"Llaveros",n:"Llavero con Nombre",d:"Un nombre en letra cursiva ($30), o dos nombres / nombre y apellido en dos renglones sobre una base ($45). Con argolla metálica.",p:"desde $30",u:"$45 MXN en dos renglones",img:"connombre"},
+ {c:"Llaveros",n:"Llavero Letra Inicial",d:"Una florecita con tu inicial al centro. Eliges el color de la flor y de la letra.",p:"$40",u:"cada uno",img:"letraflor"},
+ {c:"Llaveros",n:"Rompecabezas de Iniciales",d:"Cuatro llaveros que al unirse forman un cuadro. Ideal para amistades y familia.",p:"$200",u:"set de 4",img:"rompecabezas"},
+ {c:"Llaveros",n:"Llavero Army Bomb",d:"Tu mini Army Bomb para llevarlo a todos lados. En negro, gris, morado o lila.",p:"$50",u:"cada uno",img:"armybomb"},
+ {c:"Llaveros",n:"Llavero Personalizado",d:"¿Tienes una idea, logo o diseño? Lo hacemos realidad. Precio según el modelo.",p:"desde $40",u:"",img:"personalizado"},
+ {c:"Escuela y creadores",n:"Llave Pase al Baño",d:"Para que los alumnos pidan permiso. Niño o niña, en inglés o español.",p:"desde $50",u:"$70 MXN con nombre",img:"llavebano"},
+ {c:"Escuela y creadores",n:"Micrófono personalizado",d:"Carcasa con tu nombre o usuario; tu micrófono de verdad va por dentro.",p:"$220",u:"cada uno",img:"microfono"},
+ {c:"Escuela y creadores",n:"Topper para Pluma",d:"Tu nombre en relieve para ponerlo en tu pluma o lápiz. Eliges el color del fondo y de la letra.",p:"$25",u:"cada uno",img:"topperpluma"},
+ {c:"Escuela y creadores",n:"Cubo Infinito",d:"Cubo articulado que se dobla sin parar. Para relajarte o concentrarte.",p:"$70",u:"cada uno",img:"cubo"},
+ {c:"Hechas a tu medida",n:"Figuras Personalizadas",d:"Una persona, personaje o mascota en figura de 15 cm, pintada a mano.",p:"desde $600",u:"",img:"figura2"},
+ {c:"Fans y eventos",n:"Freebies para conciertos",d:"Llaveritos para regalar a tu fandom. 10% de descuento desde 100 piezas.",p:"desde $15",u:"por pieza",img:"freebies"}
+];
+
+let PAL={};
+const FIGE={"Estrella":"⭐","Moño":"🎀","Gatito":"🐱","Avión":"✈️","Café":"☕","Fuego":"🔥","Patito":"🐥","Corazón":"❤️","Nube":"☁️","Rayo":"⚡","Luna":"🌙","Flor":"🌸","Trébol":"🍀","Música":"🎵","Huellita":"🐾"};const FIGS=Object.keys(FIGE);
+const IDEA={c:"Hecho a tu medida",n:"Cuéntanos tu idea",d:"Escribe qué te imaginas y te cotizamos sin compromiso. Si tienes foto o dibujo de referencia, mándalo en el chat.",p:"A cotizar",u:"",img:"idea"};
+const GAL={connombre:["connombre","connombre2"],idea:["personalizado","figura2","topperpluma"],clicker:["clicker","clicker4","clicker3"],figura2:["figura2","figura1","figura3"],bandeja:["bandeja","bandeja2","bandeja3"],posavasos:["posavasos","posavasos2"],joyero:["joyero","joyero2","joyero3"],arbol:["arbol","arbol2","arbol3"]};
+const letters=s=>[...String(s||"").replace(/[^\p{L}\p{N}]/gu,"")].length;
+const qty=v=>Math.max(1,Math.min(999,parseInt(v,10)||1));
+const col=(id,label,opt)=>({t:"color",id,label,opt,small:"opcional"});
+const CANT={t:"num",id:"cant",label:"Cantidad",min:1};
+// cada formulario: campos + función de precio (devuelve {total, det} o null si es a cotizar)
+const perItem=(fn,u,extra)=>v=>{let t=0,q=0;v.items.forEach(it=>{const n=qty(it.cant);q+=n;t+=fn(it)*n;});return {total:t,det:`${q} ${u||"pieza"}${q===1?"":"s"}${extra?" · "+extra:""}`};};
+const FORMS={
+ clicker:{multi:1,unit:"Llavero",add:"+ Agregar otro nombre",f:[{t:"text",id:"nom",label:"Nombre o palabra",ph:"Ej. Sofia",req:1,hint:"Las letras del clicker no llevan acento; si escribes uno, lo quitamos solito. Cada letra es un bloque."},
+   {t:"sel",id:"comb",label:"Combinación",o:["2 colores","Intercalado","3 colores"]},
+   col("c1","Color del marco"),col("c2","Color del cuadrito"),col("c3","Color de la letra",{show:v=>v.comb==="3 colores"}),
+   {t:"sel",id:"fig",label:"Figurita al final",small:"opcional, cuenta como un bloque",o:["Ninguna",...FIGS]},{...CANT,label:"¿Cuántos con este nombre?",m:"Cantidad"}],
+   prev:1,price:v=>{const its=v.items.filter(it=>letters(it.nom));const b=its.reduce((a,it)=>a+(letters(it.nom)+(it.fig&&it.fig!=="Ninguna"?1:0))*qty(it.cant),0);if(!b)return null;const nl=its.reduce((a,it)=>a+qty(it.cant),0);const u=b>=4?25:30;const pct=b>100?20:b>50?10:0;const sub=b*u;return {total:sub-Math.round(sub*pct)/100,det:`${nl} llavero${nl===1?"":"s"} · ${b} bloque${b===1?"":"s"} × $${u} MXN${pct?` · mayoreo ${pct}%`:""}`};},
+   labels:v=>({c1:v.comb==="Intercalado"?"Color 1":"Color del marco",c2:v.comb==="Intercalado"?"Color 2":"Color del cuadrito"})},
+ connombre:{multi:1,labels:v=>({c1:String(v.estilo||"").startsWith("Dos")?"Color de la base":"Color"}),unit:"Llavero",add:"+ Agregar otro nombre",f:[{t:"text",id:"nom",label:"Nombre",ph:"Ej. Valeria o Ana Paula Torres",req:1,hint:"Cursiva: solo un nombre. Si son dos nombres o nombre y apellido, elige Dos renglones."},{t:"sel",id:"estilo",m:"Modelo",label:"Modelo",o:["Cursiva · 1 nombre · $30 MXN","Dos renglones con base · $45 MXN"]},col("c1","Color"),{...col("c2","Color de las letras"),show:v=>String(v.estilo||"").startsWith("Dos")},{...CANT,label:"¿Cuántos con este nombre?",m:"Cantidad"}],
+   price:v=>{const its=v.items.filter(it=>letters(it.nom));if(!its.length)return null;const dos=it=>String(it.estilo||"").startsWith("Dos");const multi=it=>/\S\s+\S/.test(String(it.nom).trim());if(its.some(it=>!dos(it)&&multi(it)))return {total:null,det:"El modelo cursiva es solo para un nombre. Para dos nombres o nombre y apellido elige Dos renglones ($45 MXN)."};let t=0,nl=0;its.forEach(it=>{const q=qty(it.cant);nl+=q;t+=(dos(it)?45:30)*q;});return {total:t,det:`${nl} llavero${nl===1?"":"s"} · cursiva $30 MXN · dos renglones $45 MXN`};}},
+ letraflor:{multi:1,unit:"Llavero",add:"+ Agregar otra inicial",f:[{t:"text",id:"ini",label:"Inicial",ph:"Ej. M",req:1,max:1},col("c1","Color de la flor"),col("c2","Color de la letra"),{...CANT,label:"¿Cuántos con esta inicial?",m:"Cantidad"}],price:v=>{const q=v.items.reduce((a,it)=>a+qty(it.cant),0);return {total:40*q,det:`${q} × $40 MXN`};}},
+ rompecabezas:{multi:1,unit:"Set",add:"+ Agregar otro set",f:[{t:"text",id:"i1",m:"Pieza 1 · inicial",label:"Pieza 1: inicial",ph:"Ej. A",req:1,max:1},{...col("p1","Pieza 1: color"),m:"Pieza 1 · color"},{t:"text",id:"i2",m:"Pieza 2 · inicial",label:"Pieza 2: inicial",ph:"Ej. J",req:1,max:1},{...col("p2","Pieza 2: color"),m:"Pieza 2 · color"},{t:"text",id:"i3",m:"Pieza 3 · inicial",label:"Pieza 3: inicial",ph:"Ej. D",req:1,max:1},{...col("p3","Pieza 3: color"),m:"Pieza 3 · color"},{t:"text",id:"i4",m:"Pieza 4 · inicial",label:"Pieza 4: inicial",ph:"Ej. K",req:1,max:1},{...col("p4","Pieza 4: color"),m:"Pieza 4 · color"},{...CANT,label:"¿Cuántos sets iguales?",m:"Cantidad"}],price:perItem(()=>200,"set")},
+ armybomb:{multi:1,unit:"Army Bomb",add:"+ Agregar otro color",f:[col("c","Color",{only:[29,30,25,23]}),{...CANT,label:"¿Cuántos de este color?",m:"Cantidad"}],price:perItem(()=>50)},
+ personalizado:{f:[{t:"area",id:"idea",label:"Cuéntanos tu idea",ph:"Ej. un llavero con el logo de mi negocio",req:1},col("c1","Color principal"),col("c2","Color secundario"),CANT],
+   price:v=>{const q=qty(v.cant);const pct=q>=100?15:q>=50?10:q>=25?5:0;return {total:null,det:`Desde $40 MXN c/u según el modelo${pct?` · mayoreo ${pct}% por ${q} piezas`:""}. Te cotizamos por mensaje.`};},note:"Si tienes imagen o logo, mándanosla por mensaje."},
+ burbuja:{multi:1,labels:v=>({c1:/^[23]/.test(v.modo||"")?"Color 1":"Color"}),unit:"Palabra",add:"+ Agregar otra palabra",f:[{t:"text",id:"pal",label:"Palabra o nombre",ph:"Ej. LUNA",req:1},{t:"sel",id:"tam",label:"Tamaño",o:["8 cm · $75 MXN por letra","10 cm · $80 MXN por letra","12 cm · $100 MXN por letra"]},{t:"sel",id:"modo",m:"Colores",label:"¿De cuántos colores?",o:["Todas del mismo color","2 colores intercalados","3 colores intercalados"]},col("c1","Color",{}),col("c2","Color 2",{show:v=>/^[23]/.test(v.modo||"")}),col("c3","Color 3",{show:v=>/^3/.test(v.modo||"")})],
+   price:v=>{let t=0,n=0;v.items.forEach(it=>{const k=letters(it.pal);n+=k;t+=k*(+(String(it.tam||"").match(/\$(\d+)/)||[0,75])[1]);});if(!n)return null;return {total:t,det:`${n} letra${n===1?"":"s"} en total`};}},
+ lampara:{multi:1,unit:"Lámpara",add:"+ Agregar otro color",f:[col("c1","Color de la pantalla"),{...CANT,label:"¿Cuántas de este color?",m:"Cantidad"}],price:perItem(()=>300,"","incluye foco")},
+ macetas:{multi:1,unit:"Maceta",add:"+ Agregar otro modelo",f:[{t:"sel",id:"mod",label:"Modelo",o:["Espiral morada · $80 MXN","Acanalada beige · $100 MXN","Carita rosa · $120 MXN"]},{...CANT,label:"¿Cuántas de este modelo?",m:"Cantidad"}],price:perItem(it=>+(String(it.mod||"").match(/\$(\d+)/)||[0,80])[1])},
+ posavasos:{multi:1,unit:"Set",add:"+ Agregar otro set",f:[{t:"sel",id:"mod",label:"Modelo",o:["Monstera · 4 piezas + base · $200 MXN","Monstera · 6 piezas + base · $300 MXN","Boho redondo · 4 piezas + base · $200 MXN"]},col("c1","Color de los posavasos",{only:[9,10,11,12,13,26]}),col("c2","Color de la base",{only:[27,28,29,26]}),{...CANT,label:"¿Cuántos sets iguales?",m:"Cantidad"}],price:perItem(it=>+(String(it.mod||"").match(/\$(\d+)/)||[0,200])[1],"set")},
+ bandeja:{multi:1,unit:"Bandeja",add:"+ Agregar otra forma o color",f:[{t:"sel",id:"forma",label:"Forma",o:["Nube","Estrella","Flor"]},col("c1","Color"),{...CANT,label:"¿Cuántas iguales?",m:"Cantidad"}],price:perItem(()=>80)},
+ joyero:{multi:1,unit:"Joyero",add:"+ Agregar otro color",f:[col("c1","Color"),{...CANT,label:"¿Cuántos de este color?",m:"Cantidad"}],price:perItem(()=>85)},
+ arbol:{multi:1,unit:"Árbol",add:"+ Agregar otro árbol",f:[col("c1","Color del árbol",{only:[13,3,26]}),col("c2","Color de la estrella",{only:[8,26]}),{...CANT,label:"¿Cuántos iguales?",m:"Cantidad"}],price:perItem(()=>130),note:"El árbol viene en verde olivo, rojo nochebuena o beige, y la estrella en dorado o beige."},
+ idea:{f:[{t:"area",id:"idea",m:"Idea",label:"¿Qué te imaginas?",ph:"Ej. una figura de mi perrito, un llavero con el logo de mi negocio…",req:1},{t:"text",id:"tam",m:"Tamaño",label:"Tamaño aproximado",small:"opcional",ph:"Ej. 10 cm"},{t:"text",id:"cuando",m:"Para cuándo",label:"¿Para cuándo lo necesitas?",small:"opcional",ph:"Ej. 15 de diciembre"},{...CANT,m:"Cantidad"}],price:v=>({total:null,det:"Te cotizamos por mensaje."})},
+ nacimiento:{f:[CANT],price:v=>({total:400*qty(v.cant),det:`${qty(v.cant)} set${qty(v.cant)===1?"":"s"} completo${qty(v.cant)===1?"":"s"}`})},
+ freebies:{multi:1,unit:"Diseño",add:"+ Agregar otro diseño",f:[{t:"sel",id:"tipo",label:"Tipo",o:["Army Bomb plano mini · $15 MXN","Army Bomb plano pequeño · $20 MXN","Army Bomb plano mediano · $25 MXN","Llavero freebie · $25 MXN"]},{t:"text",id:"ev",label:"¿Para qué concierto o evento?",ph:"Ej. BTS en CDMX"},col("c1","Color principal"),col("c2","Color secundario"),{...CANT,label:"Piezas",def:20}],
+   price:v=>{let sub=0,q=0;v.items.forEach(it=>{const n=qty(it.cant);q+=n;sub+=n*(+(String(it.tipo||"").match(/\$(\d+)/)||[0,15])[1]);});const pct=q>=100?10:0;return {total:sub-Math.round(sub*pct)/100,det:`${q} piezas${pct?" · 10% por 100 piezas o más":""}`};}},
+ therose:{f:[{t:"sel",id:"pres",label:"Presentación",o:["Con tarjeta","En bolsita"]},{t:"text",id:"ev",label:"¿Para qué concierto o evento?"},{...CANT,label:"Piezas",def:20}],
+   price:v=>{const q=qty(v.cant);const pct=q>=100?10:0;const sub=30*q;return {total:sub-Math.round(sub*pct)/100,det:`${q} × $30 MXN${pct?" · 10% por 100 piezas o más":""}`};}},
+ topper:{f:[{t:"text",id:"ls",label:"¿Para qué lightstick?",ph:"Ej. Army Bomb, Carat Bong…",req:1},{t:"area",id:"idea",label:"Idea o diseño",ph:"Cuéntanos cómo lo imaginas"},CANT],price:v=>({total:100*qty(v.cant),det:"$100 MXN c/u"})},
+ llavebano:{multi:1,unit:"Llave",add:"+ Agregar otra versión",f:[{t:"sel",id:"ver",label:"Versión",o:["Niño","Niña"]},{t:"sel",id:"idi",label:"Idioma",o:["Español","Inglés"]},{t:"sel",id:"connom",label:"¿Con nombre?",o:["Sin nombre · $50 MXN","Con nombre · $70 MXN"]},{t:"text",id:"nom",label:"Nombre de la escuela o maestra",show:v=>String(v.connom).startsWith("Con")},{...CANT,label:"¿Cuántas iguales?",m:"Cantidad"}],
+   price:perItem(it=>String(it.connom).startsWith("Con")?70:50)},
+ microfono:{multi:1,unit:"Micrófono",add:"+ Agregar otro nombre",f:[{t:"text",id:"nom",label:"Nombre o usuario",ph:"Ej. @andysh",req:1},col("c1","Color principal"),col("c2","Color del nombre"),{...CANT,label:"¿Cuántos con este nombre?",m:"Cantidad"}],price:v=>{const q=v.items.reduce((a,it)=>a+qty(it.cant),0);return {total:220*q,det:`${q} × $220 MXN`};},note:"Hay diferentes estilos: te mandamos opciones por mensaje."},
+ topperpluma:{multi:1,unit:"Topper",add:"+ Agregar otro nombre",f:[{t:"text",id:"nom",label:"Nombre",ph:"Ej. Mitzy",req:1},col("c1","Color del fondo"),col("c2","Color de la letra"),{...CANT,label:"¿Cuántos con este nombre?",m:"Cantidad"}],
+   price:v=>{const q=v.items.reduce((a,it)=>a+qty(it.cant),0);const pct=q>100?15:q>50?10:q>30?5:0;const sub=25*q;return {total:sub-Math.round(sub*pct)/100,det:`${q} × $25 MXN${pct?` · mayoreo ${pct}%`:""}`};}},
+ cubo:{multi:1,unit:"Cubo",add:"+ Agregar otro color",f:[col("c1","Color"),{...CANT,label:"¿Cuántos de este color?",m:"Cantidad"}],price:perItem(()=>70)},
+ figura2:{f:[{t:"area",id:"idea",label:"¿Qué figura quieres?",ph:"Ej. mi perrito, un personaje, una persona…",req:1},{t:"sel",id:"acab",label:"Acabado",o:["Mate","Brilloso"]},CANT],
+   price:v=>({total:null,det:"Desde $600 MXN, según el diseño. Te cotizamos por mensaje."}),note:"Después de enviar tu mensaje, mándanos fotos de referencia. Estamos en contacto durante todo el proceso. Tiempo: 5 a 7 días."}
+};
+const ESTADOS=["Aguascalientes","Baja California","Baja California Sur","Campeche","Chiapas","Chihuahua","Ciudad de México","Coahuila","Colima","Durango","Estado de México","Guanajuato","Guerrero","Hidalgo","Jalisco","Michoacán","Morelos","Nayarit","Nuevo León","Oaxaca","Puebla","Querétaro","Quintana Roo","San Luis Potosí","Sinaloa","Sonora","Tabasco","Tamaulipas","Tlaxcala","Veracruz","Yucatán","Zacatecas"];
+const COMMON=[{t:"sel",id:"estado",m:"Estado",label:"¿De qué estado eres?",ph:"Elige tu estado…",o:ESTADOS},{t:"text",id:"ciudad",m:"Ciudad",label:"Ciudad o municipio",small:"opcional",ph:"Ej. Villa de Álvarez"},{t:"area",id:"notas",m:"Notas",label:"Algo más que quieras decirnos",small:"opcional"}];
+const palOpts=()=>`<option value="">Elige un color…</option><option value="?">Aún no sé, ayúdenme a elegir</option>`+Object.entries(PAL).map(([n,[t]])=>`<option value="${n}">${n} · ${esc(t)}</option>`).join("");
+
+const CATS=["Todos",...new Set(PR.map(x=>x.c))];
+let cat="Todos";
+function renderFilters(){ $("#filters").innerHTML=CATS.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join(""); }
+function renderGrid(){
+  $("#grid").innerHTML=PR.filter(x=>cat==="Todos"||x.c===cat).map(x=>{const k=PR.indexOf(x), ng=(GAL[x.img]||[1]).length;return `<article class="card">
+    <button class="ph" type="button" data-open="${k}" aria-label="Ver ${esc(x.n)} con detalle"><img src="img/${x.img}.jpg" alt="${esc(x.n)}" loading="lazy">${ng>1?`<span class="more">${ng} fotos</span>`:""}</button>
+    <div class="bd"><div class="cat">${esc(x.c)}</div><h3><button type="button" data-open="${k}">${esc(x.n)}</button></h3><p>${esc(x.d)}</p>
+    <div class="price"><b>${esc(x.p)}<em class="cur">MXN</em></b>${x.u?`<small>${esc(x.u)}</small>`:""}</div>
+    <button class="btn ask" type="button" data-open="${k}">Pedir este</button></div></article>`;}).join("");
+}
+$("#filters").addEventListener("click",e=>{const b=e.target.closest("button[data-c]");if(!b)return;cat=b.dataset.c;renderFilters();renderGrid();});
+renderFilters();renderGrid();
+
+/* pedir */
+const fm=n=>{n=Math.round(n*100)/100;return "$"+n.toLocaleString("es-MX",Number.isInteger(n)?{maximumFractionDigits:0}:{minimumFractionDigits:2,maximumFractionDigits:2});};
+const sheet=$("#sheet");
+function openAsk(msg,t,sub){ $("#shT").textContent=t||"Pide tu producto"; $("#shSub").textContent=sub||"Tu mensaje ya está listo. Puedes cambiarlo si quieres."; $("#shMsg").value=msg; sheet.hidden=false; const b=$("#shCopy");b.textContent="📋 Copiar mi mensaje";b.classList.remove("done");$("#shOk").hidden=true;$("#st2").classList.add("dim");b.focus(); }
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-ask]"); if(b) openAsk(`¡Hola! Me interesa: ${b.dataset.ask}. ¿Me pasan información para hacer mi pedido? 😊`);
+});
+$("#shX").addEventListener("click",()=>{sheet.hidden=true;});
+sheet.addEventListener("click",e=>{if(e.target===sheet)sheet.hidden=true;});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")sheet.hidden=true;});
+function toast(t){const d=document.createElement("div");d.className="toast";d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),2200);}
+function copyMsg(){const ta=$("#shMsg");let ok=false;try{ta.focus();ta.select();ok=document.execCommand("copy");}catch(_){}
+  try{navigator.clipboard&&navigator.clipboard.writeText(ta.value).catch(()=>{});ok=ok||!!navigator.clipboard;}catch(_){} return ok;}
+function markCopied(){const b=$("#shCopy");b.textContent="✅ Copiado";b.classList.add("done");$("#shOk").hidden=false;$("#st2").classList.remove("dim");}
+$("#shCopy").addEventListener("click",()=>{if(copyMsg())markCopied();else toast("Selecciona el texto y cópialo");});
+document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",()=>{if(copyMsg())markCopied();}));
+const ficha=$("#ficha"); let cur=null, lastFocus=null;
+function fieldHtml(x,i){
+  const nm=i==null?x.id:`${x.id}.${i}`;
+  const lab=`<span>${esc(x.label)}${x.small?` <small>(${esc(x.small)})</small>`:""}</span>`;
+  let inp;
+  if(x.t==="text") inp=`<input name="${nm}" type="text" maxlength="${x.max||(x.id==="ciudad"?60:160)}" placeholder="${esc(x.ph||"")}" autocomplete="off">`;
+  else if(x.t==="area") inp=`<textarea name="${nm}" maxlength="300" placeholder="${esc(x.ph||"")}"></textarea>`;
+  else if(x.t==="num") inp=`<input name="${nm}" type="number" inputmode="numeric" min="1" max="999" value="${x.def||1}">`;
+  else if(x.t==="sel") inp=`<select name="${nm}">${x.ph?`<option value="">${esc(x.ph)}</option>`:""}${x.o.map(o=>`<option>${esc(o)}</option>`).join("")}</select>`;
+  else if(x.t==="color") return `<div class="fld" data-f="${nm}">${lab}<details class="cpick"><summary><i data-sw></i><b data-sn>Toca para elegir</b><em>Cambiar</em></summary><div class="cgrid" role="radiogroup" aria-label="${esc(x.label)}">${Object.entries(PAL).filter(([n])=>!(x.opt&&x.opt.only)||x.opt.only.includes(+n)).map(([n,[t,h]])=>`<label class="cs" title="${n} · ${esc(t)}"><input type="radio" name="${nm}" value="${n}" aria-label="${n} ${esc(t)}"><i style="background:${h}"></i><small>${n}</small></label>`).join("")}<label class="cs any" title="Aún no sé"><input type="radio" name="${nm}" value="?" aria-label="Aún no sé, ayúdenme a elegir"><i>?</i><small>No sé</small></label></div></details></div>`;
+  return `<label class="fld" data-f="${nm}">${lab}${inp}${x.hint?`<small class="hint" style="margin:0">${esc(x.hint)}</small>`:""}</label>`;
+}
+function vals(){const o={},it={};new FormData($("#fform")).forEach((v,k)=>{v=String(v).trim();const m=k.match(/^(.+)\.(\d+)$/);if(m){(it[m[2]]||(it[m[2]]={}))[m[1]]=v;}else o[k]=v;});
+  o.items=[...ficha.querySelectorAll(".fitem")].map(el=>it[el.dataset.i]||{});
+  if(cur&&cur.img==="clicker"){o.items.forEach(x=>x.nom=noAcc(x.nom));}
+  if(o.items.length===0&&o.nom!==undefined&&cur&&cur.img==="clicker")o.nom=noAcc(o.nom);
+  return o;}
+let nItem=0;
+function itemHtml(F,i,n){return `<div class="fitem" data-i="${i}">${F.multi?`<div class="fihead"><b>${esc(F.unit)} <span data-num>${n}</span></b><button type="button" class="firm" data-rm aria-label="Quitar">Quitar</button></div>`:""}${F.f.map(x=>fieldHtml(x,i)).join("")}${F.prev?`<div class="fprev" data-prev aria-label="Vista previa"></div>`:""}</div>`;}
+function renum(){const its=[...ficha.querySelectorAll(".fitem")];its.forEach((el,k)=>{const n=el.querySelector("[data-num]");if(n)n.textContent=k+1;const r=el.querySelector("[data-rm]");if(r)r.hidden=its.length<2;});}
+function shade(h,f){h=String(h||"#999").replace("#","");if(h.length===3)h=[...h].map(x=>x+x).join("");const n=parseInt(h,16);let r=n>>16&255,g=n>>8&255,b=n&255;r=Math.round(r*f);g=Math.round(g*f);b=Math.round(b*f);return "rgb("+[r,g,b].map(x=>Math.max(0,Math.min(255,x))).join(",")+")";}
+function bubbleHtml(v){const n=[...String(v.pal||"").toUpperCase().replace(/[^\p{L}\p{N}]/gu,"")];
+  if(!n.length)return `<span class="hint" style="margin:0">Escribe tu palabra para ver cómo queda.</span>`;
+  const h=k=>PAL[v[k]]&&v[k]!=="?"?PAL[v[k]][1]:null;const k=/^3/.test(v.modo||"")?3:/^2/.test(v.modo||"")?2:1;
+  const def=["#c8b5e7","#f4c9d6","#b7e3cd"];const cols=[h("c1")||def[0],h("c2")||def[1],h("c3")||def[2]].slice(0,k);
+  const tam=/12 cm/.test(v.tam||"")?"12":/10 cm/.test(v.tam||"")?"10":"8";
+  const L=n.map((ch,i)=>{const c=cols[i%cols.length];return `<span class="bub" style="--c:${c};--d:${shade(c,.72)};--l:${shade(c,1.18)}">${esc(ch)}</span>`;}).join("");
+  return `<div class="bubrow" style="--n:${n.length}">${L}</div><div class="bubcap">${n.length} letra${n.length===1?"":"s"} de ${tam} cm${!h("c1")?" · colores de ejemplo, elige los tuyos arriba 🎨":""}</div>`;}
+function bubRender(pv,v){const n=[...String(v.pal||"").toUpperCase().replace(/[^\p{L}\p{N}]/gu,"")];
+  if(n.length&&window.PrintoraBub3D&&PrintoraBub3D.supported){const h=k=>PAL[v[k]]&&v[k]!=="?"?PAL[v[k]][1]:null;const k=/^3/.test(v.modo||"")?3:/^2/.test(v.modo||"")?2:1;
+    const def=["#c8b5e7","#f4c9d6","#b7e3cd"];const cols=[h("c1")||def[0],h("c2")||def[1],h("c3")||def[2]].slice(0,k);
+    const tam=/12 cm/.test(v.tam||"")?"12":/10 cm/.test(v.tam||"")?"10":"8";
+    const cap=`${n.length} letra${n.length===1?"":"s"} de ${tam} cm · desliza para girarla 👆${!h("c1")?"<br>Colores de ejemplo: elige los tuyos arriba 🎨":""}`;
+    if(PrintoraBub3D.render(pv,n,cols,cap,()=>{if(cur)updForm();}))return;}
+  pv._b3=null;pv.innerHTML=bubbleHtml(v);}
+function fitBub(pv){const r=pv.querySelector(".bubrow");if(!r)return;let s=64;r.style.setProperty("--bs",s+"px");let g=0;while(r.clientWidth&&r.scrollWidth>r.clientWidth+1&&s>18&&g++<40){s-=3;r.style.setProperty("--bs",s+"px");}}
+function blocksHtml(v){const n=[...String(v.nom||"").toUpperCase().replace(/[^\p{L}\p{N}]/gu,"")];const h=k=>PAL[v[k]]?PAL[v[k]][1]:null;
+    const m=h("c1")||"#c8b5e7", c=h("c2")||"#f4c9d6", l=v.comb==="3 colores"?(h("c3")||"#2b2340"):null;
+    const bl=n.map((ch,i)=>{const sw=v.comb==="Intercalado"&&i%2;const M=sw?c:m,C=sw?m:c;return `<div class="blk" style="--m:${M};--c:${C}"><span style="color:${l||M}">${esc(ch)}</span></div>`;});
+    if(v.fig&&v.fig!=="Ninguna") bl.push(`<div class="blk" style="--m:${m};--c:${c}"><span style="font-size:18px">${FIGE[v.fig]||"★"}</span></div>`);
+    const sym=/[^\p{L}\p{N}\s]/u.test(String(v.nom||""));
+    return (bl.length?bl.join(""):`<span class="hint" style="margin:0">Escribe el nombre para ver cómo queda.</span>`)+(sym?`<span class="hint" style="margin:0;flex-basis:100%;color:var(--rosa-d)">Solo usamos letras y números: quitamos los símbolos y emojis.</span>`:"");}
+function updField(x,el,v,L){if(!el)return;
+    if(x.opt&&x.opt.show) el.hidden=!x.opt.show(v); if(x.show) el.hidden=!x.show(v);
+    if(L[x.id]) el.querySelector("span").innerHTML=esc(L[x.id])+(x.small?` <small>(${esc(x.small)})</small>`:"");
+    if(x.t==="color"){const sw=el.querySelector("[data-sw]");const h=PAL[v[x.id]];sw.style.background=h?h[1]:"";sw.textContent=v[x.id]==="?"?"?":"";el.querySelector("[data-sn]").textContent=v[x.id]?colTxt(v[x.id]):"Toca para elegir";}}
+function colTxt(v){return v==="?"?"Ayúdenme a elegir":v&&PAL[v]?`${v} · ${PAL[v][0]}`:"";}
+function updForm(){
+  if(!cur) return; const F=FORMS[cur.img]; const v=vals();
+  ficha.querySelectorAll(".fitem").forEach((el,k)=>{const iv=v.items[k]||{};const L=F.labels?F.labels(iv):{};const i=el.dataset.i;
+    F.f.forEach(x=>updField(x,el.querySelector(`[data-f="${x.id}.${i}"]`),iv,L));
+    if(F.prev){const pv=el.querySelector("[data-prev]");if(F.prev==="bub")bubRender(pv,iv);else pv.innerHTML=blocksHtml(iv);}});
+  COMMON.forEach(x=>updField(x,ficha.querySelector(`[data-f="${x.id}"]`),v,{}));
+  const pv=F.multi?v:Object.assign({},v,v.items[0]||{});
+  const r=F.price(pv);
+  $("#fsum").innerHTML=r?(r.total!=null?`<div class="big"><span>Precio estimado</span><span>${fm(r.total)} <em class="cur">MXN</em></span></div><small>${esc(r.det)}${v.estado&&v.estado!=="Colima"?" · más envío por paquetería":""}</small>`:`<div class="big" style="font-size:19px"><span>A cotizar</span></div><small>${esc(r.det)}</small>`):`<small>Llena los datos para ver tu precio.</small>`;
+}
+document.addEventListener("change",e=>{const t=e.target;if(!t.matches||!t.matches('#fform input[type="number"]'))return;let n=parseInt(t.value,10);
+  if(!(n>=1)){n=1;toast("La cantidad mínima es 1");} else if(n>999){n=999;toast("Para más de 999 piezas escríbenos y te cotizamos");}
+  if(String(n)!==t.value){t.value=n;t.dispatchEvent(new Event("input",{bubbles:true}));}});
+document.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const box=!document.querySelector("#sheet").hidden?document.querySelector("#sheet .box"):(!ficha.hidden?ficha.querySelector(".fbox"):null);if(!box)return;
+  const fs=[...box.querySelectorAll('a[href],button:not([disabled]),input,select,textarea,summary,[tabindex]:not([tabindex="-1"])')].filter(x=>x.offsetParent!==null&&!x.closest("[hidden]"));if(!fs.length)return;
+  const a=fs[0],z=fs[fs.length-1];if(!box.contains(document.activeElement)){e.preventDefault();a.focus();}else if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}});
+function openFicha(p){
+  PAL=window.PRINTORA_PAL||{}; cur=p; lastFocus=document.activeElement; const F=FORMS[p.img]; const g=GAL[p.img]||[p.img];
+  $("#fbody").innerHTML=`<div class="fgal"><div class="fmain" id="fmain" title="Toca para acercar"><img id="fimg" src="img/${g[0]}.jpg" alt="${esc(p.n)}"></div>
+    ${g.length>1?`<div class="fthumbs">${g.map((s,i)=>`<button type="button" data-g="${s}" aria-pressed="${i===0}" aria-label="Foto ${i+1}"><img src="img/th/${s}.jpg" alt="" loading="lazy"></button>`).join("")}</div>`:""}
+    <p class="hint">Toca la foto para verla más de cerca</p></div>
+    <div class="finfo"><div class="cat">${esc(p.c)}</div><h3 id="fT">${esc(p.n)}</h3><p>${esc(p.d)}</p>
+    <div class="price"><b>${esc(p.p)}<em class="cur">MXN</em></b>${p.u?`<small>${esc(p.u)}</small>`:""}</div>
+    <form class="fform" id="fform" novalidate><h4>Personaliza tu pedido</h4>
+      ${F.f.some(x=>x.t==="color"&&!(x.opt&&x.opt.only))?`<div class="note" style="margin:0">🎨 ¿Aún no sabes los colores? Puedes dejarlos en blanco: después de tu pago te mandamos la paleta y las combinaciones para que elijas.</div>`:""}
+      ${F.f.some(x=>x.t==="color")?`<a class="fpal" href="#colores" data-close>Ver la paleta de colores completa →</a>`:""}${p.img==="clicker"?`<a class="fpal" href="img/combinaciones.jpg" target="_blank" rel="noopener noreferrer">📖 Ver guía: cómo combinar colores →</a>`:""}
+      <div id="fitems">${itemHtml(F,nItem++,1)}</div>${F.multi?`<button type="button" class="btn sec fadd" data-add>${esc(F.add)}</button>`:""}
+      <div class="two">${COMMON.map(x=>fieldHtml(x)).join("")}</div>
+      ${F.note?`<div class="note">${esc(F.note)}</div>`:""}
+      <div class="fsum" id="fsum" aria-live="polite"></div>
+      <button class="btn pri" type="submit">Generar mi mensaje de pedido</button>${p!==IDEA?`<button class="btn sec pc-addbtn" type="button" data-cart>🛒 Agregar al carrito y seguir viendo</button>`:""}
+      <small class="hint" style="margin:0">El precio es estimado; te confirmamos todo por mensaje antes de pagar.</small>
+    </form></div>`;
+  if(ficha.hidden){try{history.pushState({ficha:1},"");}catch(_){}}
+  ficha.hidden=false; document.body.style.overflow="hidden";
+  $("#fform").addEventListener("input",updForm); $("#fform").addEventListener("change",e=>{if(e.target.type==="radio"){const d=e.target.closest("details");if(d)d.open=false;}updForm();});
+  $("#fform").addEventListener("submit",e=>{e.preventDefault();sendFicha();});
+  renum();
+  {let L={};try{L=JSON.parse(localStorage.getItem("printora_loc_v1")||"{}")||{};}catch(_){}
+   const se=ficha.querySelector('select[name="estado"]'),ci=ficha.querySelector('input[name="ciudad"]');
+   if(!L||typeof L!=="object"||Array.isArray(L))L={};if(se&&[...se.options].some(o=>o.value&&o.value===L.estado))se.value=L.estado;if(ci&&typeof L.ciudad==="string"&&L.ciudad.length<=60)ci.value=L.ciudad;
+   if(p!==IDEA)ficha.querySelectorAll('[data-f="estado"],[data-f="ciudad"]').forEach(el=>el.hidden=true);}
+  updForm(); $("#fX").focus();
+}
+function closeFicha(noBack){const was=!ficha.hidden;ficha.hidden=true;if(was&&!noBack&&history.state&&history.state.ficha){try{history.back();}catch(_){}}document.body.style.overflow="";cur=null;if(lastFocus)lastFocus.focus();}
+function sendFicha(toCart){
+  const F=FORMS[cur.img], v=vals(); const its=[...ficha.querySelectorAll(".fitem")];
+  for(let k=0;k<its.length;k++){const iv=v.items[k]||{};const miss=F.f.find(x=>x.req&&!iv[x.id]);
+    if(miss){const el=its[k].querySelector(`[name="${miss.id}.${its[k].dataset.i}"]`);el.focus();toast(`Falta: ${miss.label}${its.length>1?` (${F.unit} ${k+1})`:""}`);return;}}
+  const itemLines=its.map((el,k)=>{const iv=v.items[k]||{};const L=F.labels?F.labels(iv):{};const i=el.dataset.i;
+    const ls=F.f.filter(x=>{const f=el.querySelector(`[data-f="${x.id}.${i}"]`);return f&&!f.hidden&&iv[x.id]&&iv[x.id]!=="Ninguna";}).map(x=>`• ${L[x.id]||x.m||x.label}: ${x.t==="color"?colTxt(iv[x.id]):iv[x.id]}`);
+    const cf=F.f.filter(x=>{const f=el.querySelector(`[data-f="${x.id}.${i}"]`);return x.t==="color"&&f&&!f.hidden;});
+    if(cf.length&&!cf.some(x=>iv[x.id])) ls.push("• Colores: por elegir (me mandan la paleta) 🎨");
+    return (F.multi&&its.length>1?`\n${F.unit} ${k+1}:\n`:"\n")+ls.join("\n");});
+  const com=COMMON.filter(x=>v[x.id]).map(x=>`• ${x.m||x.label}: ${v[x.id]}`);
+  const pv=F.multi?v:Object.assign({},v,v.items[0]||{});
+  const r=F.price(pv);
+  const pr=r&&r.total!=null?`\n💰 Precio estimado: ${fm(r.total)} MXN (${r.det})${v.estado&&v.estado!=="Colima"?" + envío por paquetería":""}`:"\n💰 Precio: a cotizar";
+  const nom=cur.n;
+  let thenOpen=false;
+  if(!toCart&&cur!==IDEA&&window.PCart&&window.PCart.count()>0){toCart=true;thenOpen=true;}
+  if(!toCart&&!v.estado){ficha.querySelectorAll('[data-f="estado"],[data-f="ciudad"]').forEach(el=>el.hidden=false);const s=ficha.querySelector('select[name="estado"]');if(s){s.focus();s.scrollIntoView({block:"center",behavior:"smooth"});s.style.borderColor="#d64545";}toast("📍 Antes de generar tu mensaje, dinos de qué estado eres");return;}
+  if(toCart){
+    if(!window.PCart){toast("No se pudo abrir el carrito");return;}
+    const kind=cur.img==="clicker"?"clicker":["freebies","therose","topperpluma"].includes(cur.img)?"own":"general";
+    const pcs=cur.img==="burbuja"?v.items.reduce((a,it)=>a+letters(it.pal),0):F.multi?v.items.reduce((a,it)=>a+qty(it.cant),0):qty(pv.cant);
+    const blocks=kind==="clicker"?v.items.filter(it=>letters(it.nom)).reduce((a,it)=>a+(letters(it.nom)+(it.fig&&it.fig!=="Ninguna"?1:0))*qty(it.cant),0):0;
+    const lines=itemLines.join("\n").split("\n").map(x=>x.trim()).filter(Boolean);
+    const item={name:nom,lines,notas:v.notas||"",estado:v.estado||"",ciudad:v.ciudad||"",kind,qty:pcs,blocks,total:r&&r.total!=null?r.total:null};
+    const n1=its.length===1&&F.f.some(x=>x.id==="cant")?qty((v.items[0]||{}).cant):0;
+    if(n1&&(kind==="clicker"||(kind==="general"&&item.total!=null))){item.lines=lines.filter(l=>!/^• Cantidad:/.test(l));item.n=n1;item.per={qty:pcs/n1,blocks:kind==="clicker"?blocks/n1:null,total:item.total==null?null:item.total/n1};item.name=nom+" × "+n1;}
+    window.PCart.add(item,{quiet:thenOpen,ifNew:thenOpen});
+    closeFicha(thenOpen);if(thenOpen)window.PCart.open("list");return;
+  }
+  closeFicha(true);
+  if(nom==="Cuéntanos tu idea"){openAsk(`¡Hola! 😊 Tengo una idea que me gustaría hacer en 3D:${itemLines.join("\n")}${com.length?"\n\n"+com.join("\n"):""}\n\nLes mando foto o dibujo de referencia por aquí 💜`,"Cuéntanos tu idea");return;}
+  openAsk(`¡Hola! 😊 Quiero hacer un pedido que vi en su catálogo:\n\n🛍️ ${nom}${itemLines.join("\n")}${com.length?"\n\n"+com.join("\n"):""}\n${pr}\n\n¿Me ayudan con mi pedido? 💜`);
+}
+ficha.addEventListener("click",e=>{
+  if(e.target.closest("[data-cart]")){sendFicha(true);return;}
+  if(e.target===ficha||e.target.closest("#fX")){closeFicha();return;}
+  if(e.target.closest("[data-add]")){const F=FORMS[cur.img];const box=$("#fitems");box.insertAdjacentHTML("beforeend",itemHtml(F,nItem++,box.children.length+1));renum();updForm();const nw=box.lastElementChild;nw.scrollIntoView({behavior:"smooth",block:"start"});const f=nw.querySelector("input[type=text]");if(f)f.focus({preventScroll:true});return;}
+  const rm=e.target.closest("[data-rm]"); if(rm){rm.closest(".fitem").remove();renum();updForm();return;}
+  if(e.target.closest("[data-close]")){closeFicha();return;}
+  const t=e.target.closest("[data-g]"); if(t){$("#fimg").src=`img/${t.dataset.g}.jpg`;$("#fmain").classList.remove("zoom");$("#fmain").style.width="";$("#fmain").style.height="";$("#fmain").style.aspectRatio="";$("#fimg").style.width="";$("#fimg").style.height="";$("#fmain").scrollTop=0;$("#fmain").scrollLeft=0;ficha.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b===t));return;}
+  const m=e.target.closest("#fmain"); if(m){const r=m.getBoundingClientRect(),im=m.querySelector("img"),ir=im.getBoundingClientRect();const fx=Math.min(1,Math.max(0,(e.clientX-ir.left)/(ir.width||1))),fy=Math.min(1,Math.max(0,(e.clientY-ir.top)/(ir.height||1)));m.classList.toggle("zoom");if(m.classList.contains("zoom")){m.style.width=r.width+"px";m.style.height=r.height+"px";m.style.aspectRatio="auto";im.style.width=Math.round(ir.width*2.2)+"px";im.style.height="auto";const go=()=>{m.scrollLeft=fx*m.scrollWidth-m.clientWidth/2;m.scrollTop=fy*m.scrollHeight-m.clientHeight/2;};go();requestAnimationFrame(go);}else{im.style.width="";im.style.height="";m.style.width="";m.style.height="";m.style.aspectRatio="";m.scrollLeft=0;m.scrollTop=0;}}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!ficha.hidden&&sheet.hidden)closeFicha();});
+addEventListener("popstate",()=>{if(!ficha.hidden)closeFicha(true);});
+document.addEventListener("change",e=>{if(e.target.matches&&e.target.matches('#fform select[name="estado"],#fform input[name="ciudad"]')){if(e.target.tagName==="SELECT")e.target.style.borderColor="";try{const f=document.querySelector("#fform");localStorage.setItem("printora_loc_v1",JSON.stringify({estado:f.querySelector('select[name="estado"]').value,ciudad:(f.querySelector('input[name="ciudad"]')||{}).value||""}));}catch(_){}}});
+
+document.addEventListener("click",e=>{const b=e.target.closest("[data-open]");if(b)openFicha(PR[+b.dataset.open]);if(e.target.closest("[data-idea]"))openFicha(IDEA);});
+})();
+</script>
+<script>
+(()=>{const P=window.PRINTORA_PAL={1:["Naranja neón", "#ff5a0a"],2:["Naranja", "#f06a14"],3:["Rojo nochebuena", "#8e0a12"],4:["Rojo", "#c8101a"],5:["Rojo cereza", "#dc1424"],6:["Amarillo matte", "#ebb92a"],7:["Amarillo limón", "#f4dc12"],8:["Dorado", "#c48e1c"],9:["Verde pistache", "#d8e8b2"],10:["Verde menta", "#aadbc2"],11:["Verde esmeralda", "#0f5a60"],12:["Verde", "#12b85e"],13:["Verde olivo", "#566852"],14:["Rosa pastel", "#f2c0d2"],15:["Rosa coral", "#f29aa2"],17:["Rosa neón", "#ff6f86"],18:["Rosa magenta", "#c4176e"],19:["Azul cielo", "#a6dde8"],20:["Azul celeste", "#3fa6e2"],21:["Azul rey", "#1662d8"],22:["Azul marino", "#2e405f"],23:["Lila", "#a990de"],24:["Orquídea", "#b44aa8"],25:["Morado", "#6a3cbf"],26:["Beige", "#ecdcb8"],27:["Café caramelo", "#a8582c"],28:["Chocolate", "#5a2e1c"],29:["Negro", "#1d2026"],30:["Gris", "#8d9399"],31:["Blanco", "#f6f6f0"],32:["Verde olivo oscuro", "#4d6a4e"],33:["Borgoña", "#7b4466"],34:["Morado violeta", "#5a4ed8"],35:["Verde aqua", "#1fb5c4"]};document.getElementById("palGrid").innerHTML=Object.entries(P).map(([n,[t,h]])=>`<div class="sw"><i style="background:${h}"></i><div><b>${n}</b><span>${t}</span></div></div>`).join("");})();
+</script><script>(()=>{const d=document.getElementById("pzBox");if(!d)return;const im=document.getElementById("pzImg");
+document.addEventListener("click",e=>{const b=e.target.closest("[data-pz]");if(b){im.src="img/"+b.dataset.pz+".jpg";im.alt=b.querySelector("img").alt;d.showModal();return;}
+if(e.target===d||e.target.closest("#pzBox .x"))d.close();});})();</script>
+<script src="cart.js"></script>
+<script>(function(){try{var y=sessionStorage.getItem("idxY");if(y&&!location.hash){sessionStorage.removeItem("idxY");var go=function(){scrollTo(0,+y)};go();addEventListener("load",function(){go();setTimeout(go,300);setTimeout(go,900)});}}catch(e){}
+document.addEventListener("click",function(e){var a=e.target.closest("a[href^='navidad.html']");if(a){try{sessionStorage.setItem("idxY",Math.round(scrollY))}catch(x){}}},true);})();</script>
+</body></html>
