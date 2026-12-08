@@ -79,7 +79,7 @@ section.sec{padding-block:34px}
 .card p{margin:0;font-size:14.5px;color:var(--text)}
 .price{display:flex;align-items:baseline;gap:6px;margin-top:auto;padding-top:8px}
 .price b{font:700 24px var(--display);color:var(--lila-d);font-variant-numeric:tabular-nums}
-.price small{color:var(--muted);font-weight:700;font-size:13px}
+.price small{color:var(--muted);font-weight:700;font-size:13px}.card .price{flex-direction:column;align-items:flex-start;gap:2px}.card .price small{min-height:1.2em;line-height:1.2}.card .price:not(:has(small))::after{content:"\00a0";font-size:13px;line-height:1.2}@media (min-width:561px){.card .price b{white-space:nowrap}}
 .card .ask{margin-top:10px;width:100%;justify-content:center;background:var(--chip);color:var(--ink)}
 .card .ask:hover{background:var(--lila);filter:none}
 
@@ -299,7 +299,7 @@ footer{padding-block:26px 40px;color:var(--muted);font-size:13.5px;text-align:ce
 .stage .d1{background:var(--menta);left:-14px;top:38%;transform:rotate(-12deg)}.stage .d2{background:var(--rosa);right:-12px;top:14%;transform:rotate(14deg)}.stage .d3{background:var(--lila);right:18%;bottom:-14px;transform:rotate(8deg)}
 .trust{list-style:none;margin:26px 0 0;padding:16px 10px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 0;border-block:1px solid var(--line)}
 .trust li{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--text);padding:2px 22px}
-.trust li+li{border-left:1px solid var(--line)}.trust span{font-size:18px}
+.trust li+li{border-left:1px solid var(--line)}.trust span{font-size:18px}.trust .tb{width:16px;height:16px;border-radius:5px;flex:none}.trust .t1{background:var(--lila)}.trust .t2{background:var(--menta)}.trust .t3{background:var(--rosa)}
 @media (max-width:820px){.stage{padding:10px;border-radius:20px}.stage .dot{display:none}.trust{display:none}.hero2 .cta{flex-wrap:nowrap!important}.hero2 .cta .btn{flex:1 1 0!important;padding:14px 8px!important;font-size:15px}}
 
 
@@ -342,8 +342,7 @@ footer{padding-block:26px 40px;color:var(--muted);font-size:13.5px;text-align:ce
  section.sec{padding-block:34px!important}
  .hero2 .eyebrow{display:none}
  .lead-rest{display:none}
- .hero2 .cta .btn.pri{display:none!important}
- .hero2 .cta .btn.sec{flex:1 1 100%!important}
+ .hero2 .cta .btn.sec,.hero2 .cta .btn.pri{flex:1 1 0!important}
  .hero2 .lead b{display:block;margin-bottom:4px}
  .hero2{gap:24px!important}
  .sh p{font-size:14px}
@@ -411,7 +410,7 @@ section[id]{scroll-margin-top:72px}
       <div class="collage"><img src="img/clicker.jpg" alt="Llaveros clicker con nombres"><img src="img/arbol.jpg" alt="Árboles de Navidad impresos en 3D"><img src="img/joyero2.jpg" alt="Joyeros de ondas en rosa y lila"><img src="img/figura2.jpg" alt="Figura personalizada pintada a mano"></div>
     </div>
   </section>
-  <ul class="trust"><li><span>🎨</span>34 colores disponibles</li><li><span>👀</span>Vista previa antes de imprimir</li><li><span>📍</span>Hecho a mano en Colima</li></ul>
+  <ul class="trust"><li><span class="tb t1"></span>34 colores disponibles</li><li><span class="tb t2"></span>Vista previa antes de imprimir</li><li><span class="tb t3"></span>Hecho con cariño en Colima</li></ul>
   <a class="xmas" href="navidad.html"><span class="xm-ico" aria-hidden="true">🎄</span><span class="xm-t"><b>Catálogo de Navidad</b><small>Decora y regala esta temporada con piezas navideñas 🎁</small></span><span class="xm-go">Ver catálogo →</span></a>
 </div>
 
@@ -439,7 +438,7 @@ section[id]{scroll-margin-top:72px}
   <div class="aviso" role="note">
     <b>💜 ¿Cómo pido? Es muy fácil</b>
     <ol class="pasos"><li><span>1</span><div><b>Elige tu producto</b>Toca la foto o "Pedir este".</div></li><li><span>2</span><div><b>Personalízalo</b>Nombre, colores y cantidad. Ves tu precio al momento.</div></li><li><span>3</span><div><b>Mándanos tu mensaje</b>Te lo armamos para enviarlo por Instagram, Facebook o WhatsApp. Te confirmamos y te mandamos la vista previa.</div></li></ol>
-    <ul class="perks"><li>🎨 34 colores a elegir</li><li>👀 Vista previa antes de imprimir</li><li>📦 Envíos a todo México</li><li>💜 Hecho a mano en Colima</li></ul>
+    <ul class="perks"><li>🎨 34 colores a elegir</li><li>👀 Vista previa antes de imprimir</li><li>📦 Envíos a todo México</li><li>💜 Hecho con cariño en Colima</li></ul>
     <p class="sig">¿No ves lo que buscas? <button type="button" class="lnk" data-idea>Cuéntanos tu idea →</button></p>
   </div>
 </section>
