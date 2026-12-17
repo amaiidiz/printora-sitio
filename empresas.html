@@ -102,7 +102,8 @@ section.gris{background:var(--gris)}
 .gal figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .gal img{width:100%;aspect-ratio:1/1;object-fit:cover}
 .gal figcaption{padding:12px 16px;font-size:14px;font-weight:600;color:var(--ink)}
-@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}}
+.gal figure:last-child:nth-child(3n+1){grid-column:2}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr}.gal figure:last-child:nth-child(3n+1){grid-column:auto}}
 @media(max-width:440px){.gal{grid-template-columns:1fr}}
 
 /* mayoreo */
@@ -218,6 +219,7 @@ footer a{color:#fff}
       <figure><img src="img/personalizado.jpg" alt="Llaveros redondos personalizados con nombre" loading="lazy"><figcaption>Llaveros con nombre para cada persona</figcaption></figure>
       <figure><img src="img/clicker3.jpg" alt="Llaveros clicker con nombres" loading="lazy"><figcaption>Llaveros clicker con nombre</figcaption></figure>
       <figure><img src="img/perso-mapa.jpg" alt="Mapa personalizado impreso en 3D" loading="lazy"><figcaption>Piezas a medida con tu diseño</figcaption></figure>
+      <figure><img src="img/faro-portalapices.jpg" alt="Portalápices con un faro impreso en 3D, en azul marino, blanco y rojo" loading="lazy"><figcaption>Portalápices para oficina o regalo de empresa</figcaption></figure>
     </div>
   </div>
 </section>
